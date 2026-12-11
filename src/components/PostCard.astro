@@ -12,7 +12,7 @@ const postUrl = `/posts/${post.id}/`;
 const categoryUrl = `/category/${getCategorySlug(category)}/`;
 ---
 
-<article class="group flex flex-col overflow-hidden rounded-xl border border-[#E2DFD7] bg-[#F1EFEA] transition-colors hover:border-[#2D4F3E]/50">
+<article class="group flex flex-col overflow-hidden rounded-xl border border-[#E2DFD7] bg-[#F1EFEA] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2D4F3E]/50 hover:shadow-md">
   <a href={postUrl} class="block aspect-video w-full overflow-hidden bg-[#E2DFD7]">
     <img
       src={image}

@@ -105,11 +105,15 @@
 
 .prose-botanical blockquote {
   background-color: #F1EFEA;
+  border-top: 1px solid #E2DFD7;
+  border-right: 1px solid #E2DFD7;
+  border-bottom: 1px solid #E2DFD7;
   border-left: 4px solid #C26D4A;
-  padding: 16px 20px;
-  border-radius: 0 8px 8px 0;
+  padding: 20px 24px;
+  border-radius: 0 0.75rem 0.75rem 0;
   font-style: normal;
-  margin: 28px 0;
+  color: #1F2421;
+  margin: 32px 0;
 }
 
 .prose-botanical blockquote p:last-child {

@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PlantCareSnapshot from '../../components/PlantCareSnapshot.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import AdSlot from '../../components/AdSlot.astro';
+import PostCard from '../../components/PostCard.astro';
 import { SITE } from '../../config/site';
 import { formatDate, getCategorySlug } from '../../utils/categories';
 
@@ -34,6 +35,17 @@ const {
   careSpecs,
   faqs,
 } = post.data;
+
+const allPosts = (await getCollection('posts')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const sameCategoryPosts = allPosts.filter(
+  (p) => p.id !== post.id && p.data.category === category
+);
+const otherPosts = allPosts.filter(
+  (p) => p.id !== post.id && p.data.category !== category
+);
+const relatedPosts = [...sameCategoryPosts, ...otherPosts].slice(0, 3);
 
 const canonicalUrl = new URL(`/posts/${post.id}/`, Astro.site ?? SITE.url).toString();
 const imageUrl = new URL(image, Astro.site ?? SITE.url).toString();
@@ -93,15 +105,19 @@ if (faqs && faqs.length > 0) {
   <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
     <!-- Breadcrumb & Header -->
     <header class="mx-auto max-w-[740px] lg:mx-0">
-      <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 text-xs text-[#5C6660]">
+      <nav aria-label="Breadcrumb" class="mb-4 flex flex-wrap items-center gap-2 text-xs text-[#5C6660]">
         <a href="/" class="text-[#5C6660] no-underline hover:text-[#2D4F3E]">Home</a>
         <span aria-hidden="true">/</span>
         <a
           href={`/category/${getCategorySlug(category)}/`}
-          class="text-[#C26D4A] font-semibold no-underline hover:underline"
+          class="font-semibold text-[#C26D4A] no-underline hover:underline"
         >
           {category}
         </a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[240px] sm:max-w-md text-[#1F2421] font-medium">
+          {title}
+        </span>
       </nav>
 
       <h1 class="font-serif text-3xl font-bold leading-tight text-[#1F2421] sm:text-4xl lg:text-[2.65rem]">
@@ -184,6 +200,32 @@ if (faqs && faqs.length > 0) {
             </section>
           )
         }
+
+        <!-- Editorial Author Box -->
+        <aside aria-label="About the Author" class="mt-10 rounded-xl border border-[#E2DFD7] bg-[#FAF9F6] p-6">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#2D4F3E] font-serif text-lg font-bold text-white" aria-hidden="true">
+              VB
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h2 class="font-serif text-lg font-bold text-[#1F2421]">
+                  {author}
+                </h2>
+                <span class="rounded-full bg-[#F1EFEA] px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#2D4F3E] border border-[#E2DFD7]">
+                  Evidence-Based Horticulture
+                </span>
+              </div>
+              <p class="mt-2 text-sm leading-relaxed text-[#5C6660]">
+                Every {SITE.name} guide is verified against measurable indoor light levels (foot-candles/PPFD),
+                substrate air-filled porosity, and established veterinary toxicity references—never guesswork.
+              </p>
+              <a href="/about/" class="mt-2.5 inline-block text-xs font-semibold text-[#2D4F3E] no-underline hover:underline">
+                Read our editorial methodology &rarr;
+              </a>
+            </div>
+          </div>
+        </aside>
       </div>
 
       <!-- Sticky Desktop Sidebar -->
@@ -194,5 +236,32 @@ if (faqs && faqs.length > 0) {
         </div>
       </aside>
     </div>
+
+    <!-- Related Guides: 3-Column PostCard Section -->
+    {
+      relatedPosts.length > 0 && (
+        <section aria-labelledby="related-guides-heading" class="mt-16 border-t border-[#E2DFD7] pt-12">
+          <div class="flex items-end justify-between">
+            <div>
+              <h2 id="related-guides-heading" class="font-serif text-2xl font-bold text-[#1F2421]">
+                Related Guides
+              </h2>
+              <p class="mt-1 text-sm text-[#5C6660]">
+                Continue exploring indoor plant care, substrate science, and diagnostics.
+              </p>
+            </div>
+            <a href="/" class="hidden sm:inline-block text-sm font-semibold text-[#2D4F3E] no-underline hover:underline">
+              All Guides &rarr;
+            </a>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {relatedPosts.map((related) => (
+              <PostCard post={related} />
+            ))}
+          </div>
+        </section>
+      )
+    }
   </article>
 </BaseLayout>
