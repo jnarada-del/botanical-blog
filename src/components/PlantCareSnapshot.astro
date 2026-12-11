@@ -1,0 +1,48 @@
+---
+interface Props {
+  careSpecs: {
+    light: string;
+    water: string;
+    humidity: string;
+    petSafe: string;
+  };
+}
+
+const { careSpecs } = Astro.props;
+
+const items = [
+  { label: 'Light', value: careSpecs.light },
+  { label: 'Watering', value: careSpecs.water },
+  { label: 'Humidity', value: careSpecs.humidity },
+  { label: 'Pet-Safe', value: careSpecs.petSafe },
+];
+---
+
+<section
+  aria-label="Plant Care Snapshot"
+  class="my-8 rounded-xl border border-[#E2DFD7] bg-[#F1EFEA] p-5 sm:p-6"
+>
+  <div class="mb-4 flex items-center justify-between border-b border-[#E2DFD7] pb-3">
+    <h2 class="font-serif text-lg font-bold text-[#1F2421] m-0">
+      Plant Care Snapshot
+    </h2>
+    <span class="rounded-full bg-[#2D4F3E] px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white">
+      Quick Specs
+    </span>
+  </div>
+
+  <dl class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+    {
+      items.map((item) => (
+        <div class="rounded-lg border border-[#E2DFD7] bg-[#FAF9F6] p-3.5">
+          <dt class="text-xs font-semibold uppercase tracking-wider text-[#C26D4A]">
+            {item.label}
+          </dt>
+          <dd class="mt-1 text-[15px] font-medium leading-snug text-[#1F2421]">
+            {item.value}
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</section>

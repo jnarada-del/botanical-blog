@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F1EFEA" />
+  <rect x="220" y="130" width="840" height="460" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="3" />
+  <!-- Soil Layers Diagram -->
+  <rect x="300" y="190" width="680" height="90" rx="10" fill="#2D4F3E" opacity="0.9" />
+  <rect x="300" y="300" width="680" height="90" rx="10" fill="#C26D4A" opacity="0.85" />
+  <rect x="300" y="410" width="680" height="90" rx="10" fill="#5C6660" opacity="0.85" />
+  <text x="340" y="245" fill="#FAF9F6" font-family="sans-serif" font-size="26" font-weight="600">40% Pine Bark Fines (Aeration &amp; Structure)</text>
+  <text x="340" y="355" fill="#FAF9F6" font-family="sans-serif" font-size="26" font-weight="600">35% Coco Coir / Peat (Moisture Retention)</text>
+  <text x="340" y="465" fill="#FAF9F6" font-family="sans-serif" font-size="26" font-weight="600">25% Coarse Perlite &amp; Pumice (Drainage)</text>
+  <text x="64" y="660" fill="#5C6660" font-family="Georgia, serif" font-size="24" letter-spacing="2">VERDANT BENCH &#8226; SOIL &amp; LIGHT</text>
+</svg>

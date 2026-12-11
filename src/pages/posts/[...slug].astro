@@ -1,0 +1,198 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PlantCareSnapshot from '../../components/PlantCareSnapshot.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { SITE } from '../../config/site';
+import { formatDate, getCategorySlug } from '../../utils/categories';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const {
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  category,
+  author,
+  image,
+  imageAlt,
+  readingTime,
+  careSpecs,
+  faqs,
+} = post.data;
+
+const canonicalUrl = new URL(`/posts/${post.id}/`, Astro.site ?? SITE.url).toString();
+const imageUrl = new URL(image, Astro.site ?? SITE.url).toString();
+
+const articleSchema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  image: [imageUrl],
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  author: {
+    '@type': 'Person',
+    name: author,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+    url: SITE.url,
+  },
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': canonicalUrl,
+  },
+  articleSection: category,
+};
+
+const jsonLdSchemas: Record<string, unknown>[] = [articleSchema];
+
+if (faqs && faqs.length > 0) {
+  jsonLdSchemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  });
+}
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image={image}
+  imageAlt={imageAlt}
+  type="article"
+  publishedTime={pubDate.toISOString()}
+  modifiedTime={(updatedDate ?? pubDate).toISOString()}
+  jsonLd={jsonLdSchemas}
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+    <!-- Breadcrumb & Header -->
+    <header class="mx-auto max-w-[740px] lg:mx-0">
+      <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 text-xs text-[#5C6660]">
+        <a href="/" class="text-[#5C6660] no-underline hover:text-[#2D4F3E]">Home</a>
+        <span aria-hidden="true">/</span>
+        <a
+          href={`/category/${getCategorySlug(category)}/`}
+          class="text-[#C26D4A] font-semibold no-underline hover:underline"
+        >
+          {category}
+        </a>
+      </nav>
+
+      <h1 class="font-serif text-3xl font-bold leading-tight text-[#1F2421] sm:text-4xl lg:text-[2.65rem]">
+        {title}
+      </h1>
+
+      <p class="mt-4 text-lg leading-relaxed text-[#5C6660]">
+        {description}
+      </p>
+
+      <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-[#E2DFD7] py-3 text-sm text-[#5C6660]">
+        <span>By <strong class="font-semibold text-[#1F2421]">{author}</strong></span>
+        <span aria-hidden="true">&bull;</span>
+        <time datetime={pubDate.toISOString()}>Published {formatDate(pubDate)}</time>
+        {
+          updatedDate && (
+            <>
+              <span aria-hidden="true">&bull;</span>
+              <time datetime={updatedDate.toISOString()}>Updated {formatDate(updatedDate)}</time>
+            </>
+          )
+        }
+        <span aria-hidden="true">&bull;</span>
+        <span>{readingTime}</span>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Layout: Centered Reading Column (max-w 740px) + Sticky Right Sidebar -->
+    <div class="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12">
+      <!-- Reading Column -->
+      <div class="mx-auto w-full max-w-[740px] lg:col-span-8 lg:mx-0">
+        <!-- Featured 16:9 Image -->
+        <figure class="mb-8 overflow-hidden rounded-xl border border-[#E2DFD7] bg-[#E2DFD7]">
+          <img
+            src={image}
+            alt={imageAlt}
+            width="1280"
+            height="720"
+            fetchpriority="high"
+            decoding="async"
+            class="aspect-video w-full object-cover"
+          />
+        </figure>
+
+        <!-- Mobile Table of Contents -->
+        <div class="mb-6 lg:hidden">
+          <TableOfContents headings={headings} />
+        </div>
+
+        <!-- Plant Care Snapshot Card (Rendered from Frontmatter) -->
+        <PlantCareSnapshot careSpecs={careSpecs} />
+
+        <!-- Article Body -->
+        <div class="prose prose-botanical">
+          <Content />
+        </div>
+
+        <!-- In-Article AdSense Ready Slot -->
+        <AdSlot position="in-article" />
+
+        <!-- Structured FAQ Summary (matches FAQPage JSON-LD) -->
+        {
+          faqs && faqs.length > 0 && (
+            <section aria-labelledby="faq-section" class="mt-10 rounded-xl border border-[#E2DFD7] bg-[#F1EFEA] p-6">
+              <h2 id="faq-section" class="font-serif text-2xl font-bold text-[#1F2421]">
+                Quick Answers &amp; FAQs
+              </h2>
+              <dl class="mt-5 space-y-5">
+                {faqs.map((faq) => (
+                  <div class="border-b border-[#E2DFD7] pb-4 last:border-b-0 last:pb-0">
+                    <dt class="font-serif text-lg font-semibold text-[#1F2421]">
+                      {faq.question}
+                    </dt>
+                    <dd class="mt-1.5 text-[16px] leading-relaxed text-[#5C6660]">
+                      {faq.answer}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )
+        }
+      </div>
+
+      <!-- Sticky Desktop Sidebar -->
+      <aside class="hidden lg:block lg:col-span-4">
+        <div class="sticky top-24 space-y-6">
+          <TableOfContents headings={headings} />
+          <AdSlot position="sidebar" />
+        </div>
+      </aside>
+    </div>
+  </article>
+</BaseLayout>

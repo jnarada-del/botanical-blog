@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F1EFEA" />
+  <circle cx="960" cy="180" r="220" fill="#E2DFD7" opacity="0.65" />
+  <circle cx="320" cy="540" r="180" fill="#C26D4A" opacity="0.12" />
+  <!-- Terracotta Pot -->
+  <path d="M530 470H750L720 630H560L530 470Z" fill="#C26D4A" />
+  <rect x="515" y="445" width="250" height="32" rx="6" fill="#B35E3C" />
+  <!-- Stems -->
+  <path d="M640 445C640 360 560 310 490 250" stroke="#2D4F3E" stroke-width="10" stroke-linecap="round" />
+  <path d="M640 445C640 350 710 290 790 230" stroke="#2D4F3E" stroke-width="10" stroke-linecap="round" />
+  <path d="M640 445C640 340 640 240 640 165" stroke="#233E30" stroke-width="10" stroke-linecap="round" />
+  <!-- Stylized Monstera Leaves -->
+  <path d="M490 250C400 220 350 150 400 105C450 65 540 120 555 205C535 190 505 185 480 195C500 215 515 235 490 250Z" fill="#2D4F3E" />
+  <path d="M790 230C880 200 930 130 880 85C830 45 740 100 725 185C745 170 775 165 800 175C780 195 765 215 790 230Z" fill="#2D4F3E" />
+  <path d="M640 165C560 120 565 40 640 40C715 40 720 120 640 165Z" fill="#233E30" />
+  <text x="64" y="660" fill="#5C6660" font-family="Georgia, serif" font-size="24" letter-spacing="2">VERDANT BENCH &#8226; CARE GUIDE</text>
+</svg>

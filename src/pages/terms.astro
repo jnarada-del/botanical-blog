@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="Terms of Use"
+  description={`Terms of Use and horticultural disclaimers for ${SITE.name}.`}
+>
+  <article class="mx-auto max-w-[740px] px-4 py-12 sm:px-6 sm:py-16">
+    <header class="border-b border-[#E2DFD7] pb-6">
+      <h1 class="font-serif text-3xl font-bold text-[#1F2421] sm:text-4xl">
+        Terms of Use
+      </h1>
+      <p class="mt-2 text-sm text-[#5C6660]">
+        Last updated: December 11, 2026
+      </p>
+    </header>
+
+    <div class="prose prose-botanical mt-8">
+      <p>
+        By accessing and using <strong>{SITE.name}</strong> ({SITE.url}), you agree to comply with and be bound
+        by the following Terms of Use. If you do not agree with these terms, please discontinue use of this website.
+      </p>
+
+      <h2>Informational &amp; Horticultural Disclaimer</h2>
+      <p>
+        All content published on {SITE.name}, including plant care guides, soil recipes, pest treatments, and
+        troubleshooting articles, is provided for general informational and educational purposes only. Indoor growing
+        outcomes depend on local temperature, humidity, water chemistry, and light conditions.
+      </p>
+
+      <h2>Pet &amp; Human Safety Disclaimer</h2>
+      <p>
+        While we strive to classify plant toxicity accurately using established veterinary references, plant
+        species and cultivars can vary. If you suspect a pet or child has ingested any houseplant, contact a
+        licensed veterinarian or poison control center immediately. {SITE.name} is not liable for adverse reactions
+        or injuries resulting from plant exposure.
+      </p>
+
+      <h2>Intellectual Property</h2>
+      <p>
+        Unless otherwise noted, all original articles, tables, graphics, and site design elements on {SITE.name} are
+        the intellectual property of {SITE.name}. You may share links to our articles and quote brief excerpts with
+        clear attribution, but you may not republish full articles or scrape content for commercial redistribution
+        without prior written permission.
+      </p>
+
+      <h2>External Links</h2>
+      <p>
+        Our guides may reference third-party resources or external websites. We do not control and are not
+        responsible for the content, availability, or privacy practices of external sites.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions regarding these Terms of Use may be directed to{' '}
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="About Us"
+  description={`Learn about ${SITE.name}, our editorial mission, and our evidence-based indoor plant care methodology.`}
+>
+  <article class="mx-auto max-w-[740px] px-4 py-12 sm:px-6 sm:py-16">
+    <header class="border-b border-[#E2DFD7] pb-6">
+      <span class="inline-block rounded-full bg-[#C26D4A]/15 px-3 py-1 text-xs font-semibold text-[#C26D4A]">
+        Editorial Mission
+      </span>
+      <h1 class="mt-3 font-serif text-3xl font-bold text-[#1F2421] sm:text-4xl">
+        About {SITE.name}
+      </h1>
+      <p class="mt-3 text-lg text-[#5C6660]">
+        Botanically grounded, practical indoor plant care for real-world homes.
+      </p>
+    </header>
+
+    <div class="prose prose-botanical mt-8">
+      <p>
+        <strong>{SITE.name}</strong> was founded to replace vague, contradictory houseplant advice with clear,
+        measurable horticulture. Most indoor plants fail not from neglect, but from mismatched light levels,
+        compacted potting media, and rigid calendar watering schedules that ignore indoor microclimates.
+      </p>
+
+      <h2>Our Data-Backed Care Methodology</h2>
+      <p>
+        Every care guide and troubleshooting article published on {SITE.name} is structured around observable,
+        repeatable thresholds rather than guesswork:
+      </p>
+      <ul>
+        <li>
+          <strong>Light in Foot-Candles &amp; PPFD:</strong> Instead of relying solely on ambiguous labels like
+          "bright indirect light," we translate window orientations and distances into measurable light ranges.
+        </li>
+        <li>
+          <strong>Substrate Physics:</strong> We evaluate potting mixes by air-filled porosity, particle size, and
+          water-holding capacity so roots receive both moisture and oxygen.
+        </li>
+        <li>
+          <strong>Pet-Safety Verification:</strong> Toxicity classifications are cross-referenced against established
+          veterinary toxicology databases (including ASPCA references) and clearly flagged in every Plant Care Snapshot.
+        </li>
+      </ul>
+
+      <h2>Editorial Standards &amp; Independence</h2>
+      <p>
+        Our guides are written and reviewed for clarity, accuracy, and long-term plant health. When we recommend
+        amendments, moisture meters, or grow lights, those recommendations are based on horticultural performance.
+        Questions or corrections can always be sent through our <a href="/contact/">Contact page</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

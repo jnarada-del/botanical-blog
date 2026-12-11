@@ -1,0 +1,32 @@
+---
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+}
+
+const { headings } = Astro.props;
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+
+{
+  tocHeadings.length > 0 && (
+    <nav aria-label="Table of contents" class="rounded-xl border border-[#E2DFD7] bg-[#F1EFEA] p-5">
+      <h2 class="font-serif text-sm font-bold uppercase tracking-wider text-[#1F2421]">
+        In This Guide
+      </h2>
+      <ul class="mt-3 space-y-2 text-sm">
+        {tocHeadings.map((heading) => (
+          <li class:list={[heading.depth === 3 ? 'pl-3 border-l border-[#E2DFD7]' : '']}>
+            <a
+              href={`#${heading.slug}`}
+              class="block py-0.5 leading-snug text-[#5C6660] no-underline transition-colors hover:text-[#2D4F3E]"
+            >
+              {heading.text}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
