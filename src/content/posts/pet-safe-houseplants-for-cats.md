@@ -93,7 +93,7 @@ Every plant in this table is toxic and is routinely sold to first-time plant own
 | Plant | Sold as | Toxic principle | Signs to expect | Urgency |
 | :--- | :--- | :--- | :--- | :--- |
 | Pothos (*Epipremnum aureum*) | "Impossible to kill" beginner vine | Insoluble calcium oxalate | Drooling, pawing at mouth, vomiting, swelling of lips | Moderate — call vet if swelling or repeated vomiting |
-| *Monstera deliciosa* | Swiss cheese plant | Insoluble calcium oxalate | Same as pothos; usually self-limiting | Moderate |
+| Monstera (*Monstera deliciosa*) | Swiss cheese plant | Insoluble calcium oxalate | Same as pothos; usually self-limiting | Moderate |
 | Peace lily (*Spathiphyllum*) | "The safe lily" | Insoluble calcium oxalate | Oral burning, drooling, vomiting, voice change | Moderate — not kidney failure, unlike a true lily |
 | Snake plant (*Sansevieria trifasciata*) | "Air purifier" | Saponins | Nausea, vomiting, diarrhea | Moderate |
 | Aloe vera | "Medicinal succulent" | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk in small cats |
