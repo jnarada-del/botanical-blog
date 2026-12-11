@@ -39,22 +39,22 @@ The rating belongs to the species, not to the common name, and that is where mos
 
 Light figures are targets measured at leaf height at midday; 1 foot-candle (FC) equals 10.76 lux, so a phone app reading 3,000 lux is about 280 FC. Water triggers assume a pot with a drainage hole and a mix that dries within 5 to 9 days — if your mix stays wet longer, fix that first with a [chunky, bark-based blend](/posts/chunky-aroid-soil-mix-guide/), because a permanently damp pot is the real hazard to roots in any category.
 
-| Plant (scientific name) | Light at leaf height | Water trigger | Humidity | ASPCA: cats / dogs |
+| Plant | Light (FC) | Water when | RH | ASPCA |
 | :--- | :--- | :--- | :--- | :--- |
-| Parlor palm (*Chamaedorea elegans*) | 100-250 FC | Top 1 in. of mix dry; about every 7-10 days | 40%-60% RH | Non-toxic / Non-toxic |
-| Spider plant (*Chlorophytum comosum*) | 250-500 FC | Top 2 in. dry; pot noticeably lighter | 40%-60% RH | Non-toxic / Non-toxic |
-| Moth orchid (*Phalaenopsis* sp.) | 1,000-2,000 FC | Roots turn from green to silver; every 7-10 days | 50%-70% RH | Non-toxic / Non-toxic |
-| African violet (*Saintpaulia* spp.) | 300-600 FC | Surface just dry to the touch; water from below | 50%-60% RH | Non-toxic / Non-toxic |
-| Blunt-leaf peperomia (*Peperomia obtusifolia*) | 200-400 FC | Top 2 in. dry; leaves still firm | 40%-50% RH | Non-toxic / Non-toxic |
-| Boston fern (*Nephrolepis exaltata* 'Bostoniensis') | 200-400 FC | Top 1 in. barely moist — never bone dry | 60%-80% RH | Non-toxic / Non-toxic |
-| Prayer plant (*Maranta* spp.) | 150-300 FC | Top 1 in. dry; distilled or rain water | 50%-70% RH | Non-toxic / Non-toxic |
-| Cast iron plant (*Aspidistra elatior*) | 50-150 FC | Top 3 in. dry; about every 2-3 weeks | 40%-60% RH | Non-toxic / Non-toxic |
-| Ponytail palm (*Beaucarnea recurvata*) | 500-1,500 FC | Mix dry to the bottom; every 3-4 weeks | 30%-50% RH | Non-toxic / Non-toxic |
-| Wax plant (*Hoya carnosa*) | 500-1,000 FC | Top 2 in. dry; leaves slightly pliable | 40%-60% RH | Non-toxic / Non-toxic |
-| Zebra haworthia (*Haworthia* spp.) | 1,000-2,000 FC | Fully dry, then soak and drain | 30%-50% RH | Non-toxic / Non-toxic |
-| Holiday cactus (*Schlumbergera bridgesii*) | 300-600 FC | Top 2 in. dry and segments slightly soft | 40%-50% RH | Non-toxic / Non-toxic |
+| Parlor palm (*Chamaedorea elegans*) | 100-250 | Top 1 in. dry; 7-10 d | 40%-60% | Non-toxic |
+| Spider plant (*Chlorophytum comosum*) | 250-500 | Top 2 in. dry | 40%-60% | Non-toxic |
+| Moth orchid (*Phalaenopsis* sp.) | 1,000-2,000 | Roots turn silver; 7-10 d | 50%-70% | Non-toxic |
+| African violet (*Saintpaulia* spp.) | 300-600 | Surface just dry; from below | 50%-60% | Non-toxic |
+| Peperomia (*Peperomia obtusifolia*) | 200-400 | Top 2 in. dry | 40%-50% | Non-toxic |
+| Boston fern (*Nephrolepis exaltata*) | 200-400 | Top 1 in. barely moist | 60%-80% | Non-toxic |
+| Prayer plant (*Maranta* spp.) | 150-300 | Top 1 in. dry; filtered water | 50%-70% | Non-toxic |
+| Cast iron plant (*Aspidistra elatior*) | 50-150 | Top 3 in. dry; 2-3 wk | 40%-60% | Non-toxic |
+| Ponytail palm (*Beaucarnea recurvata*) | 500-1,500 | Dry to the bottom; 3-4 wk | 30%-50% | Non-toxic |
+| Wax plant (*Hoya carnosa*) | 500-1,000 | Top 2 in. dry | 40%-60% | Non-toxic |
+| Haworthia (*Haworthia* spp.) | 1,000-2,000 | Bone dry, then soak | 30%-50% | Non-toxic |
+| Holiday cactus (*Schlumbergera bridgesii*) | 300-600 | Top 2 in. dry; 2-3 wk | 40%-50% | Non-toxic |
 
-Watermelon peperomia (*Peperomia argyreia*), areca palm (*Dypsis lutescens*), and calathea (*Calathea* spp.) are also on both the cat and dog non-toxic lists and fit the same middle rows of the table; the areca palm wants 400 to 800 FC and fluoride-free water.
+Every species in that table appears in the **non-toxic** section of both the ASPCA cat list and the ASPCA dog list; "Non-toxic" in the last column means both. Watermelon peperomia (*Peperomia argyreia*), areca palm (*Dypsis lutescens*), and calathea (*Calathea* spp.) are also on both the cat and dog non-toxic lists and fit the same middle rows of the table; the areca palm wants 400 to 800 FC and fluoride-free water.
 
 ### The three rows that will kill a plant if you follow the rest
 
@@ -90,15 +90,15 @@ Because a cat's reach is the variable that matters, height beats every other tac
 
 Every plant in this table is toxic and is routinely sold to first-time plant owners as easy or air-purifying. None belongs in a home with a cat that samples leaves — and the last two entries need a call to a veterinarian, not observation.
 
-| Plant | Sold as | Toxic principle | Signs to expect | Urgency |
-| :--- | :--- | :--- | :--- | :--- |
-| Pothos (*Epipremnum aureum*) | "Impossible to kill" beginner vine | Insoluble calcium oxalate | Drooling, pawing at mouth, vomiting, swelling of lips | Moderate — call vet if swelling or repeated vomiting |
-| Monstera (*Monstera deliciosa*) | Swiss cheese plant | Insoluble calcium oxalate | Same as pothos; usually self-limiting | Moderate |
-| Peace lily (*Spathiphyllum*) | "The safe lily" | Insoluble calcium oxalate | Oral burning, drooling, vomiting, voice change | Moderate — not kidney failure, unlike a true lily |
-| Snake plant (*Sansevieria trifasciata*) | "Air purifier" | Saponins | Nausea, vomiting, diarrhea | Moderate |
-| Aloe vera | "Medicinal succulent" | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk in small cats |
-| Sago palm (*Cycas revoluta*) | "Mini palm" | Cycasin | Vomiting, black stool, jaundice, seizures | **Emergency** — liver failure, often fatal |
-| ZZ plant (*Zamioculcas zamiifolia*) | "Thrives on neglect" | Not on the ASPCA list | Assume oxalate irritation until proven otherwise | Treat as toxic; keep out of reach |
+| Plant | Toxic principle | Signs | Urgency |
+| :--- | :--- | :--- | :--- |
+| Pothos (*Epipremnum aureum*) | Calcium oxalate | Drooling, pawing at mouth, vomiting, lip swelling | Moderate — vet if swelling |
+| Monstera (*Monstera deliciosa*) | Calcium oxalate | Drooling, vomiting; usually self-limiting | Moderate |
+| Peace lily (*Spathiphyllum*) | Calcium oxalate | Oral burning, drooling, voice change | Moderate — not kidney failure |
+| Snake plant (*Sansevieria trifasciata*) | Saponins | Nausea, vomiting, diarrhea | Moderate |
+| Aloe vera | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk |
+| Sago palm (*Cycas revoluta*) | Cycasin | Vomiting, black stool, jaundice, seizures | **Emergency** — often fatal |
+| ZZ plant (*Zamioculcas zamiifolia*) | Unlisted | Assume oxalate irritation | Treat as toxic |
 
 Two rules close the gaps in that table. First, the ASPCA database is a compilation of frequently reported plants, not an exhaustive botanical census: **a plant missing from the list is unrated, not safe**, which is exactly the ZZ plant's position. Second, "lily" is not a category — true lilies and daylilies (*Lilium*, *Hemerocallis*) cause acute kidney injury in cats from pollen, petals, or vase water within 24 to 72 hours, while peace lily and calla lily cause mouth irritation only. If a bouquet arrives with unlabelled lilies, keep it out of the house rather than identifying it later.
 
