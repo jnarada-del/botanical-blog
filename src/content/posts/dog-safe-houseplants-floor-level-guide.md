@@ -22,7 +22,7 @@ faqs:
   - question: "Is aloe vera toxic to dogs?"
     answer: "Yes. Aloe vera is listed as toxic to dogs and cats; the anthraquinones and saponins in the latex under the leaf skin cause vomiting, diarrhea, and lethargy, and the main risk in a small dog is dehydration rather than organ damage. Keep aloe on a shelf at 36 in. (90 cm) or higher, or skip it, and note that the bitter taste stops some dogs but not a curious puppy."
   - question: "Are ZZ plants safe for dogs?"
-    answer: "There is no safe answer from the ASPCA list, because Zamioculcas zamiifolia is not on it. An unlisted plant is unrated, not cleared: aspirated and chewed ZZ tissue is widely reported to cause the same oral burning and drooling as the calcium-oxalate aroids, so treat it as toxic. If you already own one, keep it above 36 in. (90 cm) and out of a dog's chew path rather than relying on the missing entry."
+    answer: "There is no safe answer from the ASPCA list, because Zamioculcas zamiifolia is not on it. An unlisted plant is unrated, not cleared: chewed ZZ tissue is widely reported to cause the same oral burning and drooling as the calcium-oxalate aroids, so treat it as toxic. If you already own one, keep it above 36 in. (90 cm) and out of a dog's chew path rather than relying on the missing entry."
 ---
 
 **Nine houseplants below are listed by the ASPCA as non-toxic to dogs, and each one holds up in a floor pot if you give it the light and water targets in the table — the plant is rarely what sends a dog to the vet, the pot's contents usually are.** Check the scientific name on the tag rather than the common name, then deal with the two hazards a cat owner never faces: a dog's mouth at soil level, and a body heavy enough to tip any pot it leans on.
