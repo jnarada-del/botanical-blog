@@ -2,7 +2,7 @@
 title: "Pet-Safe Houseplants for Cats: 12 ASPCA-Verified Picks"
 description: "Twelve houseplants the ASPCA lists as non-toxic to cats and dogs, with measured light, water, and humidity targets — plus the lookalikes that send pets to the vet."
 pubDate: 2026-12-12
-updatedDate: 2026-12-12
+updatedDate: 2026-12-15
 category: "Pet-Safe"
 author: "Verdant Bench Editorial"
 image: "/images/posts/pet-safe-houseplants-for-cats.jpg"
@@ -98,9 +98,9 @@ Every plant in this table is toxic and is routinely sold to first-time plant own
 | Snake plant (*Sansevieria trifasciata*) | Saponins | Nausea, vomiting, diarrhea | Moderate |
 | Aloe vera | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk |
 | Sago palm (*Cycas revoluta*) | Cycasin | Vomiting, black stool, jaundice, seizures | **Emergency** — often fatal |
-| ZZ plant (*Zamioculcas zamiifolia*) | Unlisted | Assume oxalate irritation | Treat as toxic |
+| ZZ plant (*Zamioculcas zamiifolia*) | Calcium oxalate | Drooling, pawing at mouth, vomiting, diarrhea | Moderate |
 
-Two rules close the gaps in that table. First, the ASPCA database is a compilation of frequently reported plants, not an exhaustive botanical census: **a plant missing from the list is unrated, not safe**, which is exactly the ZZ plant's position. Second, "lily" is not a category — true lilies and daylilies (*Lilium*, *Hemerocallis*) cause acute kidney injury in cats from pollen, petals, or vase water within 24 to 72 hours, while peace lily and calla lily cause mouth irritation only. If a bouquet arrives with unlabelled lilies, keep it out of the house rather than identifying it later.
+Two rules close the gaps in that table. First, the ASPCA database is a compilation of the plants most frequently reported to its poison center, not an exhaustive botanical census — the ASPCA says so in its own introduction to the list — so **a plant missing from the list is unrated, not safe.** Second, "lily" is not a category — true lilies and daylilies (*Lilium*, *Hemerocallis*) cause acute kidney injury in cats from pollen, petals, or vase water within 24 to 72 hours, while peace lily and calla lily cause mouth irritation only. If a bouquet arrives with unlabelled lilies, keep it out of the house rather than identifying it later.
 
 Our [Monstera care guide](/posts/monstera-deliciosa-care-guide/) covers that plant properly for households without cats, and the [full Pet-Safe category](/category/pet-safe/) collects the rest of these guides.
 
