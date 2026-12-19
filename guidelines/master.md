@@ -29,7 +29,7 @@ This document is the single source of truth for **Pickle** (the managing AI agen
   - **핵심 주제**: 실내 식물 관리(`Care Guides`), 증상별 진단·해결(`Troubleshooting`), 배합토·채광·식물등(`Soil & Light`), 반려동물 안전 식물(`Pet-Safe`).
   - **타겟 독자**: 아파트·실내에서 반려식물을 키우는 영어권 독자 및 반려동물(고양이·강아지) 보호자.
 - **고정 이미지 화풍 프롬프트**: `clean natural-light botanical editorial photography, calm indoor home studio aesthetic, soft daylight, shallow depth of field, no text, no numbers, no logos, no watermark` (16:9, 1280×720 실제 JPEG).
-- **현재 벤치마킹 리스트 (최대 10개, 2026-12-14 기준)**:
+- **현재 벤치마킹 리스트 (최대 10개, 2026-12-20 기준)**:
   1. `The Spruce` (Houseplants — 계절·증상별 실용 가이드 구조 참고)
   2. `Ohio Tropics` (측정 기반 채광·관수·진단 설명 참고)
   3. `Houseplant Journal` (Darryl Cheng — PPFD/광량·과학적 관리 톤 참고)
@@ -37,13 +37,16 @@ This document is the single source of truth for **Pickle** (the managing AI agen
   5. `Iowa State University Extension` / `Clemson HGIC` (병해충·토양 원예 팩트 참고)
   6. `Patch Plants` (2026-12-14 신규 — 원예학자 집필·검수 표기, 글마다 '직답 → 식물 과학 → 출처' 3단 구성, 증상별 진입 허브 'Fix a plant problem', 저자 자격 박스. 우리 구조와 가장 가까운 상위 경쟁자이므로 구성 차별화는 '측정 수치의 출처 밀도'에서 가져간다)
   7. `Planet Houseplant` (2026-12-14 신규 — Watering/Light/Pests/Propagation 과업별 허브 + '흔한 오해 반박' 헤드라인, 실사용 제품 라운드업으로 상업 의도 키워드 흡수. 우리는 제품 라운드업 대신 진단·계산 콘텐츠로 같은 키워드 공간을 노린다)
+  8. `Epic Gardening` (2026-12-20 신규 — 'Pothos' 허브 아래 care/watering/yellow leaves/black tips/root rot/varieties/repot 글이 촘촘히 이어지는 허브-스포크 클러스터, 작성자·최종수정일 표기, 6분 읽기 단위, 제품 추천으로 상업 키워드 흡수. 시사점: 종 관리 가이드를 허브로 두고 증상·토양·채광 글로 내부링크를 건 클러스터 단위로 설계하고, 제품 추천 대신 자체 계산표로 차별화한다)
+  9. `The Planters Guild` (2026-12-20 신규 — Extension·Kew POWO 인용을 문장 단위로 다는 grow guide 형식, 상단 'Quick Read ~40초' 요약, 작성·검토·정정 이력 표기, 품종 표 포함. 우리와 가장 가까운 근거 기반 경쟁자이므로 차별화는 ① 홈 스케일 계산(화분 용적·건조층 부피 비율·재관수량) ② 표와 수치로 통설을 반박하는 문단 ③ 자체 이미지의 일관성에서 가져간다)
   *(주 1회 신규 채널 2개 탐색·분석 후 최대 10개 한도 내 교체·보완)*
-- **이번 주 집중 키워드 및 글 구조 전략 (2026-12-11 ~ 2026-12-17)**:
-  - 4개 카테고리(`Care Guides` · `Troubleshooting` · `Soil & Light` · `Pet-Safe`) 균형 편성 + Direct Answer Lead + `careSpecs` 4항목 + 비교/진단 표 + `faqs` 2~4개 + 내부 링크.
-  - **주간 어휘 학습**: 주 1회 영어권 실내 식물 커뮤니티(`r/houseplants`, `r/plantclinic`)에서 자연스러운 구어 표현·질문 패턴 학습(비속어·갈등 용어 제외).
+- **이번 주 집중 키워드 및 글 구조 전략 (2026-12-18 ~ 2026-12-24)**:
+  - 4개 카테고리(`Care Guides` · `Troubleshooting` · `Soil & Light` · `Pet-Safe`) 균형 편성(12-20 오전 기준 5·5·5·5 완성) + 종 관리 가이드를 허브로 증상·토양·채광·반려동물 안전 글로 내부링크를 거는 클러스터 구조 + Direct Answer Lead + `careSpecs` 4항목 + 비교/진단 표 + `faqs` 2~4개 + 내부 링크.
+  - **주간 어휘 학습**: 주 1회 영어권 실내 식물 커뮤니티(`r/houseplants`, `r/plantclinic`, 대체 공개 포럼)에서 자연스러운 구어 표현·질문 패턴 학습(비속어·갈등 용어 제외).
 - **변경 이력 (PART 2 전용)**:
   - `2026-12-13`: 공통 블로그 지침(`PART 1`·`PART 2`) 반영.
   - `2026-12-14` (주간 갱신 1/1, 이전 내용 보존): 벤치마킹 리스트 5개 → 7개로 확장(`Patch Plants`, `Planet Houseplant` 추가). 편성 전략은 변경 없음(4개 카테고리 균형 + Direct Answer Lead + `careSpecs` 4항목 + 비교·진단 표 + `faqs` 2~4개 + 내부 링크). 관찰: 상위 영문 채널 2곳 모두 '직답 첫 문단 + 출처 표기 + 저자·검수 신뢰 표시'를 이미 갖추고 있어, 차별점은 ① 대학 Extension 수치의 병기 밀도 ② 경쟁 글이 베끼는 통설을 측정값으로 반박하는 문단(예: 12-14 펄라이트 불소 통설, '퍼미스가 더 배수 잘함' 통설) ③ 표·계산으로 독자가 자기 화분 값으로 환산하게 만드는 구성으로 고정한다. 커뮤니티 어휘 학습(`r/houseplants`·`r/plantclinic`)은 이번 회차에 reddit 직접 조회가 HTTP 403으로 막혀 미완 — 다음 회차에 접근 가능한 경로로 재시도.
+  - `2026-12-20` (주간 갱신 2/2, 이전 내용 보존): 벤치마킹 리스트 7개 → 9개로 확장(`Epic Gardening`, `The Planters Guild` 추가). 편성 전략 날짜 구간을 2026-12-18 ~ 2026-12-24로 갱신하고 '종 관리 가이드 허브 + 증상·토양·채광·반려동물 스포크' 클러스터 문구를 보강. 커뮤니티 어휘 학습은 `r/houseplants`·`r/plantclinic`·`old.reddit.com` 직접 조회가 이번에도 HTTP 403이라 공개 포럼 스레드(Houzz/GardenWeb pothos 질문 5건, 2016~2021)로 대체: "stuck my finger in the soil", "laid off watering", "picked them off", "freaked out", "roots sticking out of the drainage hole", "let it dry out fully before watering again", "fresh soil w/ 50% added perlite" 등 일상 동사구와 질문 패턴을 관찰 — 어휘·동사구만 참고하고 속어·갈등 용어는 제외.
 
 ---
 
