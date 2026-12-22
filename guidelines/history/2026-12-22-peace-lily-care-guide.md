@@ -1,0 +1,38 @@
+# 2026-12-22 (evening) — Peace Lily Care Guide: Light, Watering, Blooming, and Repotting
+
+- **Published (KST)**: 2026-12-22 (2/2 evening run of the daily routine; 19:40 slot)
+- **Category**: Care Guides (6th of the category; total 24 posts — Care Guides 6, Soil & Light 6, Troubleshooting 6, Pet-Safe 6 — balanced 6·6·6·6)
+- **Target keyword**: peace lily care (secondary: peace lily care guide, peace lily light requirements, how often to water a peace lily, peace lily not blooming, peace lily brown tips, spathiphyllum care, peace lily repotting)
+- **URL slug**: `peace-lily-care-guide`
+- **Live URL**: https://botanical-blog.jnarada.workers.dev/posts/peace-lily-care-guide/
+- **Image**: `public/images/posts/peace-lily-care-guide.jpg` (1280×720 progressive JPEG, q88, center-cropped from the generator's 1344×756 PNG with PIL; PART 2 fixed style — peace lily with two white spathe blooms in a cream ribbed stoneware pot on a pale oak side table beside a bright east-facing window with sheer linen curtains, soft winter light; no text/numbers/logos, no people or pets; checked visually)
+- **Origin**: written fresh this run. `images` CLI returned ok (no 429). Completes the 12-21 daily-report plan (Care Guides 6th = peace lily species care guide, paired with the morning Pet-Safe 6 peace-lily-toxic-to-cats spoke).
+
+## Why this article and this angle
+- The morning post (`is-peace-lily-toxic-to-cats`, Pet-Safe 6) was the pet-safety spoke; this is the species hub care guide that links to it and completes the 6·6·6·6 category balance.
+- **Differentiating device 1 — the two light thresholds.** University of Missouri Extension G6515: grows at 50-250 FC (540-2,690 lux); needs medium light of 250-1,000 FC (2,690-10,764 lux) to flower (best above 750 FC). WVU 25-100 FC filtered; UT Extension 75-200+ FC; RHS "deeper shade rarely flowers"; UAEX tolerates to 20 FC but won't flower. UF/IFAS ENH958 production 1,500-2,500 FC, bleaches above 2,500 FC, sunburn fix at 2,500 FC / 90°F (32.2°C).
+- **Differentiating device 2 — daily light integral.** Purdue HO-238-B: Spathiphyllum minimum acceptable ~2 mol/m²/day, good ~4, high 6-10. House Plant Journal measured west-window peace lily: 150 FC until 2 p.m., daily average 248 FC, PPFD 49.6 µmol/m²/s, DLI 4.29 mol/m²/day = "Good quality".
+- **Differentiating device 3 — the pot math, applied.** Top 1-in. dry trigger (The Spruce; BHG; RHS "top few cm") = about 26% of the 1.69 L in a 6-in. pot; refill pour 6-in. 110-160 mL (0.5-0.7 cup), weight loss ~93-139 g; scaled table for 4/6/8/12-in. pots from the frustum model in our pot-capacity guide.
+- **Differentiating device 4 — water quality table.** Fluoride (RHS; UAEX sensitive list; Maryland Extension), chlorine, carbon filters (don't remove fluoride), RO/distilled (leaching caveat), rainwater, dehumidifier water, softened water (sodium burn, UF/IFAS Nassau). Flush 3× soil volume 2-3×/year (Gardening Know How) vs 2× pot volume in our pot guide; ENH958: leaching before cutting fertilizer.
+- **Differentiating device 5 — the "crash" vs root rot split.** UF/IFAS ENH958: under-watering is the most common interior problem and the whole plant wilts ("crash"); RHS: droop recovers promptly. Over-watering → yellow leaves + root and stem diseases (Clemson).
+- **Differentiating device 6 — bloom mechanics.** Immature <1 year won't flower (Clemson); mature 1-3 years, blooms twice a year spring/fall (BHG); GA3 nursery spray → blooms ~2 months after spraying (UAEX; BHG); bloom turns pale green after 10 days and lasts another month (NC State); individual blooms about a month (ENH958); extra fertilizer doesn't fix non-blooming (BHG); at least 10-12 h light/day (Real Simple).
+- **Differentiating device 7 — fertilizer numbers with thresholds.** Clemson 20-20-20 at 1/4 strength every 6-8 weeks spring-summer; UF/IFAS ENH1216 low-dose 3×/year; ENH958 interior 50 ppm N monthly or 0.8-1.2 dS/m; pour-through 1 dS/m deficiency / 2 adequate / 3+ cut back; not salt tolerant (ENH1216).
+- **Differentiating device 8 — temperature table** (Clemson 68-85°F day + 10°F night drop, avoid <60°F; SDSU 65-80°F, avoid ≤55°F; RHS 55-75°F; UF/IFAS 75-85°F pref, growth reduced ≤50°F, 35°F some cultivars injured; ENH958 70-90°F production, 45°F chilling, 52°F 5 days delays, shipping 55-60°F; MoBot 55-40°F slows, extended <40°F damage).
+- **Differentiating device 9 — cultivar table** (Clemson: Wallisii, Little Angel, Starlight, Jetty, Allison, Domino, Mauna Loa/Supreme, Sensation; RHS: Chopin, Bellini, Sweet Lauretta, Mauna Loa 90 cm).
+- **Myth-busting**: "low light means dark corner", NASA air-purifying claim (Cummings & Waring 2019: median 0.023 m³/h; 460-46,000 plants for 500 sq ft), letting tap water sit removes fluoride, wilting as a watering signal, overpotting, extra fertilizer to force blooms, misting/pebble tray (Kohl 1994: 0% at 300 mm; BHG: peace lilies too large for pebble trays), feeding in winter.
+- **Pet section**: ASPCA toxic to cats and dogs (Mauna Loa adds horses), insoluble calcium oxalates, NC State Medium, not a true lily, 24 in. placement rule, gloves for sap (RHS), Poison Control (888) 426-4435, links to the morning post and the cat/dog rosters.
+
+## Structure
+- Direct Answer Lead in the first two sentences; 12 H2 blocks (Quick Care Overview, Light, Watering, Temperature and Humidity, Soil/Pot/Repotting, Fertilizing/Pruning/Dividing, Blooming, Pests and Diseases, Peace Lily and Pets, What Doesn't Work, Sources, FAQ) with 16 H3 subsections, no skipped heading levels.
+- 12 Markdown tables (care snapshot; light ladder; cultivar table; watering rules; refill pours by pot size; water sources; temperature thresholds; repotting signals; fertilizer schedules; bloom factors; bloom clock; pest/symptom diagnostic), all auto-wrapped by `rehype-table-wrapper.mjs`.
+- `careSpecs` 4 keys populated with measurable values (50-250 FC grow / 250-1,000 FC flower / 1,500-2,500 FC production, 2,500 FC bleach; top 1 in. dry + 110-160 mL refill; 50% RH, 40%-60%; ASPCA toxic, NC State Medium, not a true lily).
+- 4 `faqs` matching the bottom FAQ section (FAQPage JSON-LD): how often to water; how much light to bloom; brown tips; not blooming.
+- Internal links: 26 in-body links across 17 unique URLs — category/pet-safe; posts: is-peace-lily-toxic-to-cats, pet-safe-houseplants-for-cats, dog-safe-houseplants-floor-level-guide, holiday-plants-pet-safe-guide, chunky-aroid-soil-mix-guide, perlite-vs-pumice-houseplant-soil, peat-moss-vs-coco-coir-houseplants, crispy-brown-leaf-tips-humidity-math (×2), how-much-water-does-a-pot-hold (×3), grow-light-distance-houseplants, how-long-should-grow-lights-be-on, root-rot-houseplants-diagnosis-treatment, houseplant-leaves-turning-yellow-diagnosis, spider-mites-houseplants-knockdown-protocol, fungus-gnats-houseplants-eradication-protocol, white-mold-on-houseplant-soil.
+- `featured` unchanged: only `monstera-deliciosa-care-guide.md` remains `true`.
+
+## Notes / open items
+- Mail check (`verdantbench OR botanical-blog OR "Verdant Bench"`, `in:anywhere`): 0 results — no Verdant Bench inquiries. Recent inbox (2 days) scanned: no Verdant Bench items; no rights/deletion/partnership/spam items.
+- Category totals after this post: Care Guides 6, Soil & Light 6, Troubleshooting 6, Pet-Safe 6 (24 posts).
+- Daily report sent this run (2/2 evening): `[일간보고 - 백호롱] 2026-12-22 Verdant Bench 일간 성과 및 다음 날 실행안` → `jnarada@gmail.com`.
+- `canonical` and `sitemap-0.xml` still point at `https://verdantbench.com` until the custom domain is connected (unchanged; awaiting 호롱 님's domain confirmation).
+- `PART 1`/`PART 2` not modified this run (weekly PART 2 update was done 12-20).
