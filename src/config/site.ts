@@ -3,7 +3,7 @@ export const SITE = {
   tagline: 'Evidence-based indoor plant care, soil science, and home gardening.',
   description:
     'Practical, botanically grounded indoor plant care guides, troubleshooting diagnostics, soil & light science, and pet-safe plant recommendations.',
-  url: 'https://verdantbench.com',
+  url: 'https://botanical-blog.jnarada.workers.dev',
   email: 'hello@verdantbench.com',
   author: 'Verdant Bench Editorial',
   language: 'en-US',

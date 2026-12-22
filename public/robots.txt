@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://verdantbench.com/sitemap-index.xml
+Sitemap: https://botanical-blog.jnarada.workers.dev/sitemap-index.xml

@@ -100,4 +100,5 @@ For every new article or site update, follow this exact sequence:
 
 ## 6. Pending Production Setup Tasks
 - [ ] Replace `site` in `astro.config.mjs`, `url`/`email`/`formAction` in `src/config/site.ts`, and `Sitemap` in `public/robots.txt` when a custom domain and Formspree/Web3Forms endpoint are ready.
+  - Note (2026-12-23): `verdantbench.com` is in use by an unrelated company, so canonical, sitemap and RSS now use `https://botanical-blog.jnarada.workers.dev` until 호롱 님 picks a domain that is free. Keep `public/google090a168b92519fc0.html` (Search Console ownership file).
 - [ ] Insert live Google AdSense `<ins class="adsbygoogle">` tags into `src/components/AdSlot.astro` after AdSense approval.

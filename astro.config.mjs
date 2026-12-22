@@ -7,7 +7,7 @@ import { rehypeTableWrapper } from './src/utils/rehype-table-wrapper.mjs';
 import cloudflare from '@astrojs/cloudflare';
 
 export default defineConfig({
-  site: 'https://verdantbench.com',
+  site: 'https://botanical-blog.jnarada.workers.dev',
   output: 'static',
   integrations: [sitemap()],
 
