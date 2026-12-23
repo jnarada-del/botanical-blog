@@ -1,0 +1,36 @@
+# 2026-12-24 (morning) — Coffee Grounds for Houseplants: Do They Work? The Numbers
+
+- **Published (KST)**: 2026-12-24 (1/2 morning run of the daily routine; 08:40 slot)
+- **Category**: Soil & Light (7th of the category; total 27 posts — Care Guides 7, Soil & Light 7, Troubleshooting 7, Pet-Safe 6)
+- **Target keyword**: coffee grounds for houseplants (secondary: are coffee grounds good for houseplants, do coffee grounds make soil acidic, spent coffee grounds compost, coffee grounds fungus gnats, coffee grounds mold houseplants, coffee grounds pets caffeine)
+- **URL slug**: `coffee-grounds-for-houseplants`
+- **Live URL**: https://botanical-blog.jnarada.workers.dev/posts/coffee-grounds-for-houseplants/
+- **Image**: `public/images/posts/coffee-grounds-for-houseplants.jpg` (1280×720 progressive JPEG, q88, resized with PIL from the generator's 1344×756 JPEG; PART 2 fixed style — ribbed cream stoneware pot with a heartleaf philodendron on a pale oak bench beside a bright window with sheer linen curtains, glazed bowl of dark spent coffee grounds with a brass spoon and folded linen cloth beside it, soft winter daylight; no text/numbers/logos, no people or pets; checked visually with `read_file`)
+- **Origin**: written fresh this run; balances the 4 categories after the morning Fiddle Leaf Fig Care Guide (Care Guides 7) and evening mealybugs post (Troubleshooting 7). `images` CLI returned ok (no 429).
+- **Mail check** (`verdantbench OR botanical-blog`, `newer_than:1d`): 1 result — Google Search Console Team "Search Console 사용하기" (automated service notice, 2026-12-23 08:29, already logged 12-23) — not an inquiry, no reply, no opreport urgent.
+
+## Why this article and this angle
+- **Topic gap**: Soil & Light had aroid mix, peat vs coir, perlite vs pumice, pot capacity, and three grow-light posts, but nothing on kitchen-scrap amendments or soil chemistry myths. "Coffee grounds for houseplants" is a high-volume, myth-heavy query; the blog's measurable angle (extension pH/N/C:N data + rate trials) makes it a strong differentiator from lifestyle posts.
+- **Differentiating device 1 — measured composition table.** pH after brewing 6.5–6.8 (OSU; NYBG ~6.8) vs brew 4.7–5.3 and aged grounds 7–8 (Missouri) vs decomposing 4.6–8.4 (Arizona/WSU); N 1–2% (OSU), fertilizer value 2.0–0.3–0.2 (Ask Extension MN); protein >10% dry weight; K the largest mineral (WSU after Mussatto 2011/Cruz 2012); C:N 24–26:1 → ~10:1 (WSU; Missouri 24:1); caffeine 180 mg/100 g (Cruz et al., 2012); bulk density 0.338 g/cm³ raw, 0.36–0.46 g/cm³ composted, 57% in #25 fraction + 42% finer (Dunford et al., 2026).
+- **Differentiating device 2 — pot-scale nitrogen math.** 10% composted grounds in a 6-in pot (169 mL × 0.45 g/cm³ = 76 g) = roughly 0.8–1.5 g total N, released slowly.
+- **Differentiating device 3 — acidity myth in numbers.** Log-scale comparison table; Hardgrove & Livesley 2016 field pH matched the fertilized soil; OSU list of acid-lovers coffee will not fix.
+- **Differentiating device 4 — controlled-trial table (8 studies).** Hardgrove & Livesley 2016 (5% v/v fresh grounds: poor growth in all 5 species; C:N 23; pH not the cause; 5% cut weeds 50%); SARE GS19-209 / Birnbaum (non-composted 10–90% stunted eggplant, killed basil ≥50%; composted OK to 50% eggplant, 10% better; basil >25% phytotoxic); Ronga et al. 2015 (compost up to 40% peat replacement for potted basil/tomato); Cruz et al. 2012 (2.5–10% improved lettuce biomass, fell above); Cervera-Mata 2017 (10% reduced lettuce growth); Dunford et al. 2026 (5–10% accelerated-composted grounds improved lettuce/petunia; EC limits higher rates); Picca et al. 2023 (compost EC 1.05–2.02 vs 0.5 dS/m; early EC stunting; 50% in peat raised tomato fruit 60.8–100.3%; C:N <21 maturity); Hu et al. 2024 review (<5% by weight in pots can help; higher inhibits; pot effect fades 3–4 months, field ~12 months).
+- **Differentiating device 5 — why pots are harsher.** No leaching (Ask Extension MN: avoid in potted houseplants, soluble salts), fine particles pack/crust (NYBG; Missouri ≤1 in; WSU water-repellent when dry), moisture flies/mold (NYBG fruit flies; WSU mold on stored grounds), no houseplant-specific benefit found (Ask Extension MI: test only on low-value plants).
+- **Differentiating device 6 — composting routes with limits.** OSU recipe 3 parts leaves : 1 part fresh grass clippings : 1 part grounds, turn weekly, 3–6 months, ≤20% by volume (WSU; EPA 25% via Ask Extension); cool before adding; electric composter 5–10 days to Solvita stability (1 day still active), EC rises (Dunford 2026); vermicomposting conflict (WSU warns, Liu & Price 2011; MI Ask Extension and Missouri positive) resolved as dose; no open indoor bins (NYBG fruit flies).
+- **Differentiating device 7 — rate table by pot size.** Frustum volumes from existing pot-capacity post (4 in 451 mL → 12 in 14.9 L; 6 in 1.69 L); 5% and 10% doses in mL/tbsp/cups/grams (bulk density 0.45 g/cm³); 6-in example 169 mL (0.71 cup, ~76 g) replaces base mix volume; rates-to-avoid table.
+- **Differentiating device 8 — surface-damage diagnostic table.** Crust, mold, flies, salt crust, yellowing, gnat-remedy claim — each with mechanism and fix, cross-linked to white mold, fungus gnat, yellow-leaf, and pot-capacity posts. OSU slug result (1–2% caffeine drench, 2% killed 95% orchid snails) contrasted with WSU "no published evidence grounds repel/kill garden pests".
+- **Differentiating device 9 — pet caffeine table with math.** ACVP toxic doses 140 mg/kg dogs, 80–150 mg/kg cats; Pet Poison Helpline baseline 9 mg/lb; 180 mg/100 g spent grounds → 10-lb dog ~50 g wet grounds to baseline, ~350 g to ACVP dose; 10-lb cat ~200 g / ~380 g; signs in 1–2 h; unused grounds considerably more potent; APCC (888) 426-4435 / PPH (800) 213-6680.
+
+## Structure
+- Direct Answer Lead in first two sentences; 15 H2 blocks in body plus FAQ, no skipped heading levels.
+- 9 Markdown tables (claim vs measurement; composition; pH by material; 8-study trial table; composting methods; pot-size dose; rates to avoid; surface-symptom diagnostic; pet caffeine), all auto-wrapped by `rehype-table-wrapper.mjs` (9/9 in built HTML).
+- `careSpecs` 4 keys populated with measurable values; 4 `faqs` matching the bottom FAQ section (FAQPage JSON-LD 4 questions in built HTML).
+- Internal links: 23 unique internal hrefs in built HTML, 0 missing targets (categories soil-and-light, pet-safe; 17 post links incl. aroid mix, perlite vs pumice, peat vs coir, pot capacity, white mold, fungus gnats, yellow leaves, grow light distance, monstera, peace lily).
+- `featured` unchanged: only `monstera-deliciosa-care-guide.md` remains `true`.
+- Build: `NODE_OPTIONS=... npm run build` → 36 pages built; Zod schema, sitemap (`coffee-grounds-for-houseplants` present in sitemap-0.xml), RSS, canonical (`https://botanical-blog.jnarada.workers.dev/posts/coffee-grounds-for-houseplants/`) verified.
+- `readingTime`: "11 min read" (~6,500 words in body incl. sources).
+
+## Notes / open items
+- No email report sent (email reporting stopped 2026-12-22; opreport only). No urgent item, so no opreport sent this run.
+- Category totals after this post: Care Guides 7, Soil & Light 7, Troubleshooting 7, Pet-Safe 6 (27 posts).
+- Custom domain still pending 호롱 님's choice; canonical/sitemap/RSS point at `https://botanical-blog.jnarada.workers.dev`.
