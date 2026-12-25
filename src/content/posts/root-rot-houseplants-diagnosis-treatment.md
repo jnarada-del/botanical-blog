@@ -54,7 +54,7 @@ Maryland Extension warns that plants exposed to excess moisture show the same sy
 | Stem base black, soft, or collapsing; leaves dropping | Crown rot, the stem-level form of the same disease (Maryland) | Feel the stem at the soil line | Take cuttings from healthy tissue, or discard the plant (Maryland) |
 | White fuzz on the soil surface, roots not checked | A saprophytic mold feeding on the wet surface — a signal, not rot by itself | Check the mix's dry-down; roots may still be fine | Fix the dry-down; see the [white mold guide](/posts/white-mold-on-houseplant-soil/) |
 
-One more look-alike: yellow leaves can also be aphids, mites, scale, high soluble salts, or simply age (Maryland's indoor-plant diagnostic table lists all of them beside root rot). Pest signs are covered in the [spider mite protocol](/posts/spider-mites-houseplants-knockdown-protocol/), and salt crusts call for a heavy leaching watering rather than less water.
+One more look-alike: yellow leaves can also be aphids, mites, scale, high soluble salts, or simply age (Maryland's indoor-plant diagnostic table lists all of them beside root rot). Pest signs are covered in the [spider mite protocol](/posts/spider-mites-houseplants-knockdown-protocol/), and salt crusts call for a heavy leaching watering rather than less water. If the leaves are curling rather than fully wilting, our [houseplant leaf curling diagnostic](/posts/houseplant-leaves-curling-diagnosis/) runs the same soil and pot-weight checks to sort out the other six causes — dry air, sudden light, cold drafts, pests on new growth, and root stress.
 
 ## The Root Check: How to Confirm Root Rot in 4 Steps
 
