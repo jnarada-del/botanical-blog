@@ -51,7 +51,7 @@ Light figures are targets measured at leaf height at midday; 1 foot-candle (FC) 
 | Prayer plant (*Maranta* spp.) | 150-300 | Top 1 in. dry; filtered water | 50%-70% | 6-12 in. tall, 18 in. wide | Low and spreading, so raise it or accept gnawed edges |
 | African violet (*Saintpaulia* spp.) | 300-600 | Surface just dry; water from below | 50%-60% | 6-8 in. rosette | Too small for a floor pot; put it at 30 in. or higher |
 | Boston fern (*Nephrolepis exaltata*) | 200-400 | Top 1 in. barely moist | 60%-80% | 2-3 ft fronds | Soft fronds invite mouthing — hang it high or skip it |
-| Moth orchid (*Phalaenopsis* spp.) | 1,000-2,000 | Roots turn silver; 7-10 d | 50%-70% | 12-24 in. leaves | Clear pot at floor level shows wet roots; keep it on a stand |
+| [Moth orchid](/posts/phalaenopsis-orchid-care-guide/) (*Phalaenopsis* spp.) | 1,000-2,000 | Roots turn silver; 7-10 d | 50%-70% | 12-24 in. leaves | Clear pot at floor level shows wet roots; keep it on a stand |
 | Blue echeveria (*Echeveria* spp.) | 1,000-2,000 | Bone dry, then soak | 30%-50% | 4-8 in. rosette | The only succulent here; a 4 in. clay pot by a south window |
 
 Areca palm (*Dypsis lutescens*), wax plant (*Hoya carnosa*), ponytail palm (*Beaucarnea recurvata*), haworthia, and holiday cactus (*Schlumbergera bridgesii*) are also on the ASPCA's non-toxic list for dogs and fit the same care ranges; the areca palm wants 400 to 800 FC and fluoride-free water.
