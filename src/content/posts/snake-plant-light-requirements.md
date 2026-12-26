@@ -55,7 +55,7 @@ Extension services publish window-by-window estimates, and they are the fastest 
 | South or west window, up to 5 ft, sun on the leaves | 300–1,000 FC | Good growth, but midday summer sun through glass can reach 1,500 FC and more |
 | South window, at the glass | 1,000–2,400 FC | Too much in summer; pull back 2–3 ft or filter with a sheer curtain |
 
-Two things sink these estimates in real rooms. Glass, blinds, and window screens cut the reading, and distance does the rest: light falls off fast enough that a spot 8 to 10 ft from any window rarely supports new growth, no matter how bright the room looks to your eye. Your eyes adapt; a meter does not, which is why the same hallway and the same desk by a window can differ by a factor of ten and both read as "bright enough" to you.
+Two things sink these estimates in real rooms. Glass, blinds, and window screens cut the reading, and distance does the rest: light falls off fast enough that a spot 8 to 10 ft from any window rarely supports new growth, no matter how bright the room looks to your eye. Your eyes adapt; a meter does not, which is why the same hallway and the same desk by a window can differ by a factor of ten and both read as "bright enough" to you. For the full comparison of all four window directions, including how the ranking flips between winter and summer, see [Best Window for Houseplants](/posts/best-window-for-houseplants/).
 
 ## Where the Sources Disagree
 
