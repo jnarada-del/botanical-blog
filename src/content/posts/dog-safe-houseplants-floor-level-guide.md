@@ -54,7 +54,7 @@ Light figures are targets measured at leaf height at midday; 1 foot-candle (FC) 
 | [Moth orchid](/posts/phalaenopsis-orchid-care-guide/) (*Phalaenopsis* spp.) | 1,000-2,000 | Roots turn silver; 7-10 d | 50%-70% | 12-24 in. leaves | Clear pot at floor level shows wet roots; keep it on a stand |
 | Blue echeveria (*Echeveria* spp.) | 1,000-2,000 | Bone dry, then soak | 30%-50% | 4-8 in. rosette | The only succulent here; a 4 in. clay pot by a south window |
 
-Areca palm (*Dypsis lutescens*), wax plant (*Hoya carnosa*), ponytail palm (*Beaucarnea recurvata*), haworthia, and holiday cactus (*Schlumbergera bridgesii*) are also on the ASPCA's non-toxic list for dogs and fit the same care ranges; the areca palm wants 400 to 800 FC and fluoride-free water.
+Areca palm (*Dypsis lutescens*), wax plant (*Hoya carnosa*), ponytail palm (*Beaucarnea recurvata*), haworthia, and holiday cactus (*Schlumbergera bridgesii*) are also on the ASPCA's non-toxic list for dogs and fit the same care ranges; the areca palm wants 400 to 800 FC and fluoride-free water. For the moth orchid, the [orchid and cats breakdown](/posts/are-orchids-toxic-to-cats/) lists all 22 ASPCA-listed orchid species and the pot hazards to keep away from a dog.
 
 ### The three rows that fail if you treat them all alike
 

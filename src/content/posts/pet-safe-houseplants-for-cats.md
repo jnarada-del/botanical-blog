@@ -58,7 +58,7 @@ Every species in that table appears in the **non-toxic** section of both the ASP
 
 ### The three rows that will kill a plant if you follow the rest
 
-- **Moth orchid** ([full care guide](/posts/phalaenopsis-orchid-care-guide/)) is the one plant on this list that fails in a "low light is safe" corner. At 300 FC it grows leaves and no flowers for years; at 1,000 to 2,000 FC behind a sheer curtain it reblooms. Water it on root color, not on a calendar — silver roots at the pot wall mean thirsty, green means wait.
+- **Moth orchid** ([full care guide](/posts/phalaenopsis-orchid-care-guide/)) is the one plant on this list that fails in a "low light is safe" corner. At 300 FC it grows leaves and no flowers for years; at 1,000 to 2,000 FC behind a sheer curtain it reblooms. Water it on root color, not on a calendar — silver roots at the pot wall mean thirsty, green means wait. The [orchid toxicity breakdown](/posts/are-orchids-toxic-to-cats/) covers the 22 ASPCA-listed orchid species and the pot hazards.
 - **Boston fern** is the only entry here that should never dry out completely. Top 1 inch barely moist, 60% to 80% RH, and no radiator within 3 ft (1 m). Below 40% RH the fronds crisp from the tips inward within a week.
 - **Ponytail palm** is a succulent in a tree's body. At 30% to 50% RH and 3 to 4 weeks between waterings it is nearly indestructible; watered like a fern, it rots at the caudex with no warning.
 
