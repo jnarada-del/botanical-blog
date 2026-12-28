@@ -149,7 +149,7 @@ One further caution from orchid growers: roots grown in sphagnum do not adapt ea
 
 | Source | Daytime | Nighttime | Limits and notes |
 | :--- | :--- | :--- | :--- |
-| NYBG | 65–85°F | 55–60°F | Several weeks at 55–60°F nights in autumn help initiate a spike; a sharp drop or spike causes bud drop |
+| NYBG | 65–85°F | 55–60°F | Several weeks at 55–60°F nights in autumn help initiate a spike; a sharp drop or spike causes bud drop ([bud blast guide](/posts/orchid-bud-blast-dropping-buds/)) |
 | Missouri Botanical Garden | 70–80°F | 60s°F | Upper limit 95°F, lower limit 50°F; 55°F nights for several weeks in autumn initiate spikes |
 | Clemson HGIC 1560 | 10–15°F warmer than night | Minimum 65°F | Avoid placing plants by a window in extremely cold weather |
 | Chicago Botanic Garden | 70–80°F | — | Orchids should not touch the window glass, which can be too hot or too cold |
@@ -382,7 +382,7 @@ Recovery of a moth orchid is measured in months because the plant grows slowly. 
 | Weeks 2–8 | Watch the base for new root tips; keep the plant secure in its pot; keep water off the crown | Extension specialists say recovery "might take a couple months or more" (Ask Extension/UMD, 2025) |
 | Around month 3 | Continue the routine; check that the new mix is drying on schedule | An AOS photo series shows a repotted root-rotted Phalaenopsis three months later, plump again |
 | Months 4–12 | Judge by new leaves; resume weak fertilizer once roots are active | A moth orchid grows only one or two new leaves a year (Missouri Botanical Garden) |
-| Next season | Keep autumn nights at 55–60°F for several weeks to initiate a spike; avoid drafts and sharp temperature swings | Bud drop follows drafts and sudden changes (NYBG; Missouri Botanical Garden) |
+| Next season | Keep autumn nights at 55–60°F for several weeks to initiate a spike; avoid drafts and sharp temperature swings | Bud drop follows drafts and sudden changes (NYBG; Missouri Botanical Garden; [bud blast guide](/posts/orchid-bud-blast-dropping-buds/)) |
 
 The two numbers that explain the impatience: a moth orchid adds one or two leaves a year (Missouri Botanical Garden), and an AOS example took three months to recover. If the old wrinkled leaves never smooth out, that is normal — NYBG says they will not straighten and points to the new leaves as the proof.
 

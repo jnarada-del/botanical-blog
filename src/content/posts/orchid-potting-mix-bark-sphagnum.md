@@ -312,7 +312,7 @@ Most "orchid root rot" stories trace back to one of these, and most of them are 
 | :--- | :--- | :--- |
 | **Potting in standard potting soil or garden soil** | Packs tightly, holds too much water, suffocates roots — root rot and plant death (Missouri Botanical Garden) | Use a commercial orchid bark mix, or long-fiber sphagnum |
 | **Moving up to a much bigger pot** | Excess medium holds water the roots never reach; roots rot (Missouri Botanical Garden; Clemson) | Pot for the root mass; reuse the same pot if roots fit (Illinois Orchid Society; Iowa State) |
-| **Repotting while in bud or bloom** | The shock causes bud drop and lost flowers (Missouri Botanical Garden; Batchelor, AOS) | Wait until the flowers fade and new roots appear |
+| **Repotting while in bud or bloom** | The shock causes bud drop and lost flowers (Missouri Botanical Garden; Batchelor, AOS) — see our [bud blast guide](/posts/orchid-bud-blast-dropping-buds/) | Wait until the flowers fade and new roots appear |
 | **Reusing old bark or moss** | Decomposed medium has lost its air spaces and may carry salts and pathogens (Missouri Botanical Garden; Allikas, AOS) | Fresh mix every time |
 | **Using landscape bark mulch or barbecue charcoal** | Wood shreds and fines decay quickly and pack down (Roberts, AOS; Missouri Botanical Garden); briquettes are coal dust | Buy orchid mix and horticultural charcoal |
 | **Tapping the pot or packing the mix hard to settle it** | Fines sink to the bottom and hold water there (Wang et al. 2007); hard packing pulverizes perlite (Clemson) | Work the mix in with fingers, press gently, do not tap |
