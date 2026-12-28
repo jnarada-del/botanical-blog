@@ -201,7 +201,7 @@ Air movement is the other half of the humidity rule. Stagnant, humid air is as d
 
 ## Potting Medium and Pot: Bark, Not Soil
 
-A Phalaenopsis is not planted in soil. Its roots need air as much as water, and standard potting mix suffocates them — Missouri Botanical Garden states that potting a moth orchid in standard mix results in root rot and plant death, and Clemson says the same. Use a commercial orchid mix: usually fir or sequoia bark, often with horticultural charcoal and perlite, in medium grade for a mature plant (Missouri Botanical Garden; Colorado State).
+A Phalaenopsis is not planted in soil. Its roots need air as much as water, and standard potting mix suffocates them — Missouri Botanical Garden states that potting a moth orchid in standard mix results in root rot and plant death, and Clemson says the same. Use a commercial orchid mix: usually fir or sequoia bark, often with horticultural charcoal and perlite, in medium grade for a mature plant (Missouri Botanical Garden; Colorado State). For the ingredient-by-ingredient breakdown, bark grades, and the measured water-holding numbers behind bark versus sphagnum, see our [Phalaenopsis potting mix guide](/posts/orchid-potting-mix-bark-sphagnum/).
 
 ### Bark vs. sphagnum at a glance
 
