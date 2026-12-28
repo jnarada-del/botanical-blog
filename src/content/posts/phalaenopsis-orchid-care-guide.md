@@ -197,7 +197,7 @@ Against EPA's 30%–50% indoor comfort range and the 10%–20% RH that heated ho
 
 Air movement is the other half of the humidity rule. Stagnant, humid air is as detrimental to orchids as cold drafts (NYBG), and high humidity plus no airflow encourages disease (Iowa State; Clemson). Use a fan or ceiling fan on low so the leaves barely move — if they move a lot, reduce or reposition the fan (Iowa State). An open window when temperatures are in range, a humidifier's breeze, or a small fan all work (NYBG).
 
-**Wrinkled or leathery leaves** are the classic sign of too little water reaching the leaf — either the medium stayed too dry or the roots are damaged (UMD; Iowa State; NC State). AOS's beginner lesson notes that leaves wrinkle in both over- and underwatering because either way the root system can no longer take up water, so the only way to tell them apart is to look at the roots: plump, firm roots in intact bark mean water more often; brown, mushy roots mean overwatering, and dry, crumbling roots mean underwatering (AOS; Iowa State).
+**Wrinkled or leathery leaves** are the classic sign of too little water reaching the leaf — either the medium stayed too dry or the roots are damaged (UMD; Iowa State; NC State). AOS's beginner lesson notes that leaves wrinkle in both over- and underwatering because either way the root system can no longer take up water, so the only way to tell them apart is to look at the roots: plump, firm roots in intact bark mean water more often; brown, mushy roots mean overwatering, and dry, crumbling roots mean underwatering (AOS; Iowa State). For the full root-squeeze triage and seven causes, see our [wrinkled orchid leaves diagnosis](/posts/wrinkled-orchid-leaves-diagnosis-treatment/).
 
 ## Potting Medium and Pot: Bark, Not Soil
 
@@ -292,7 +292,7 @@ Iowa State lists the four reasons orchids fail to rebloom: insufficient light, i
 | Dark green, stiff leaves; no spike | Too little light | Move to a brighter window or add a grow light | UMD; Missouri Botanical Garden; Iowa State |
 | Yellow-green leaves; pink or red margins | Too much light | Filter with a sheer curtain or move back from the glass | Missouri Botanical Garden; UMD |
 | White, then brown patches facing the window | Sunburn | Shade immediately; damaged tissue stays damaged | Iowa State |
-| Wrinkled, leathery, accordion-folded leaves | Underwatering, low humidity, or damaged roots (leaves wrinkle in both over- and underwatering) | Check roots: dry and crumbling = water more often; black and mushy = overwatered, repot | UMD; Iowa State; NC State; AOS |
+| Wrinkled, leathery, accordion-folded leaves | Underwatering, low humidity, or damaged roots (leaves wrinkle in both over- and underwatering) | Check roots: dry and crumbling = water more often; black and mushy = overwatered, repot ([full diagnosis](/posts/wrinkled-orchid-leaves-diagnosis-treatment/)) | UMD; Iowa State; NC State; AOS |
 | Oldest lower leaves yellow and drop | Normal aging (one or two new leaves a year, old leaves die at the base) | No action | Missouri Botanical Garden |
 | Yellowing growth with shriveled leaves | Root loss from overwatering | Repot in fresh mix in a small pot, reduce watering | AOS |
 | Brown, mushy roots; soggy bark | Root rot | Repot, remove dead roots, water less | Iowa State; Missouri Botanical Garden |

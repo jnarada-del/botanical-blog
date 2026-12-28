@@ -140,7 +140,7 @@ Houseplant forums, YouTube channels, and garden centers all offer root rot remed
 | Reusing the old mix or garden soil | Thrift | Old mix and drainage water can carry root rot fungi (Wisconsin); garden soil "often contains root rot fungi" (Wisconsin; Maryland) |
 | Adding water to a wilted plant without checking the mix | Habit | Excess water and drought stress look the same above ground (Maryland); Iowa State says wilting may be "commonly mistaken for lack of water" |
 
-One caveat on the peroxide study: it tested one orchid cultivar in greenhouse conditions, not every houseplant. But the direction matches the extension consensus — no university extension service recommends hydrogen peroxide as a root rot treatment, and none of the three root rot protocols here treats it as a first aid step.
+One caveat on the peroxide study: it tested one orchid cultivar in greenhouse conditions, not every houseplant. But the direction matches the extension consensus — no university extension service recommends hydrogen peroxide as a root rot treatment, and none of the three root rot protocols here treats it as a first aid step. For moth orchids specifically — wrinkled leaves, the root-squeeze test, and the rescue — see our [wrinkled orchid leaves diagnosis](/posts/wrinkled-orchid-leaves-diagnosis-treatment/).
 
 ## Prevention: A Winter Watering System
 
