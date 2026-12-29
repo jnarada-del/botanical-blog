@@ -190,7 +190,7 @@ Sphagnum is acidic to begin with, and after a few months of *Phalaenopsis* growt
 
 ## The Pot Is Part of the Mix
 
-A pot is not a neutral container: its size and material decide how much water the mix holds after you finish watering, and how fast that water leaves. Orchid sources agree on the rule, and it runs opposite to the instinct that a bigger pot means a happier plant.
+A pot is not a neutral container: its size and material decide how much water the mix holds after you finish watering, and how fast that water leaves. For the clear-versus-opaque question, including the research on root light and containment, see our [orchid clear-pot guide](/posts/do-orchids-need-clear-pots/). Orchid sources agree on the rule, and it runs opposite to the instinct that a bigger pot means a happier plant.
 
 **Pot for the root mass, not the top growth.** The Missouri Botanical Garden says to choose a container that just accommodates the root system without bending or wrapping roots to fit; if the pot is too large, the excess medium retains too much water and the roots rot. Clemson says the pot should be just large enough to contain the root system, and too large a container will hold moisture and damage roots. The same garden notes that most orchids are actually more likely to flower well when kept moderately pot-bound. The AOS culture sheet puts it as "mature plants can grow in the same container until the potting medium starts to decompose, usually in two years," and Iowa State says orchids often do not need a larger container at all — just new media. The Illinois Orchid Society's rule: if all the roots fit into the same size pot, there is no need to go bigger.
 

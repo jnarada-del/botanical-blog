@@ -215,7 +215,7 @@ A Phalaenopsis is not planted in soil. Its roots need air as much as water, and 
 
 Some growers blend bark and moss for a middle ground (Iowa State); Colorado State lists a mix of medium-grade redwood bark chips, hardwood charcoal, coarse peat moss, and perlite. Whatever the blend, the container must have drainage, often with extra holes on the bottom and sides (Iowa State; Missouri Botanical Garden).
 
-**Pot choice.** Clear plastic pots are common because the roots can photosynthesize and you can see root color and moisture (NC State; Iowa State). Net pots, slotted pots, and terracotta with bottom and side holes are also listed by Iowa State. Orchids "like cramped quarters," and a properly sized container often looks a little too small (Iowa State); Missouri Botanical Garden says to pot for the root mass and avoid overpotting. If you drop the plastic pot into a decorative outer pot, never let that outer pot hold water (Iowa State; RHS; Clemson).
+**Pot choice.** Clear plastic pots are common because the roots can photosynthesize and you can see root color and moisture (NC State; Iowa State). Whether the pot needs to be clear at all, and what the 2024 root-oxygen and 2008 root-containment studies show, is covered in our [clear-pot guide](/posts/do-orchids-need-clear-pots/). Net pots, slotted pots, and terracotta with bottom and side holes are also listed by Iowa State. Orchids "like cramped quarters," and a properly sized container often looks a little too small (Iowa State); Missouri Botanical Garden says to pot for the root mass and avoid overpotting. If you drop the plastic pot into a decorative outer pot, never let that outer pot hold water (Iowa State; RHS; Clemson).
 
 ### Repotting: when, how often, and what size pot
 
