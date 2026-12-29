@@ -266,7 +266,7 @@ There is no single right cut; it depends on the plant's condition. If the spike 
 
 ### How to get a moth orchid to rebloom
 
-Iowa State lists the four reasons orchids fail to rebloom: insufficient light, improper fertilization, wrong day length (for species that need a specific photoperiod), and no temperature drop. UMD adds that low light is the most common cause of a plant not reflowering. The checklist follows:
+Iowa State lists the four reasons orchids fail to rebloom: insufficient light, improper fertilization, wrong day length (for species that need a specific photoperiod), and no temperature drop. UMD adds that low light is the most common cause of a plant not reflowering. The full cut-or-keep decision, the temperature-induction research, and a month-by-month calendar are in our [orchid rebloom guide](/posts/how-to-get-an-orchid-to-rebloom/). The short checklist follows:
 
 1. **Fix the light first.** 1,000–1,500 FC, light-green leaves, east window or grow light. If leaves are dark green, nothing else will compensate.
 2. **Give the autumn temperature drop.** 10–15°F cooler nights for several weeks, ideally 55–60°F (Iowa State; NYBG; Missouri Botanical Garden). Large-flowered white hybrids and spring-flowering species need about a week near 55°F in autumn; modern dwarf hybrids, bred from summer-flowering species, do not require the chill (NC State).
