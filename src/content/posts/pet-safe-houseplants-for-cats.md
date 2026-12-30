@@ -95,7 +95,7 @@ Every plant in this table is toxic and is routinely sold to first-time plant own
 | Pothos (*Epipremnum aureum*) | Calcium oxalate | Drooling, pawing at mouth, vomiting, lip swelling | Moderate — vet if swelling |
 | Monstera (*Monstera deliciosa*) | Calcium oxalate | Drooling, vomiting; usually self-limiting | Moderate |
 | Peace lily (*Spathiphyllum*) | Calcium oxalate | Oral burning, drooling, voice change | Moderate — not kidney failure |
-| Snake plant (*Sansevieria trifasciata*) | Saponins | Nausea, vomiting, diarrhea | Moderate |
+| [Snake plant](/posts/is-snake-plant-toxic-to-cats/) (*Sansevieria trifasciata*) | Saponins | Nausea, vomiting, diarrhea | Moderate |
 | Aloe vera | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk |
 | Sago palm (*Cycas revoluta*) | Cycasin | Vomiting, black stool, jaundice, seizures | **Emergency** — often fatal |
 | ZZ plant (*Zamioculcas zamiifolia*) | Calcium oxalate | Drooling, pawing at mouth, vomiting, diarrhea | Moderate |
