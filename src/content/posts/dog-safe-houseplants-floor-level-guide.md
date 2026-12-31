@@ -138,7 +138,7 @@ Start with any species on the ASPCA non-toxic list, then fix the pot rather than
 
 ### Is aloe vera toxic to dogs?
 
-Yes. *Aloe vera* is listed as toxic to dogs and cats, and the anthraquinones and saponins in the latex under the leaf skin cause vomiting, diarrhea, and lethargy. Organ damage is uncommon; dehydration in a small dog is the realistic risk. Keep aloe at 36 in. (90 cm) or above, which suits its need for 1,000 to 2,000 FC by a south or west window anyway.
+Yes. *Aloe vera* is listed as toxic to dogs and cats, and the anthraquinones and saponins in the latex under the leaf skin cause vomiting, diarrhea, and lethargy. Organ damage is uncommon; dehydration in a small dog is the realistic risk. Keep aloe at 36 in. (90 cm) or above, which suits its need for 1,000 to 2,000 FC by a south or west window anyway — our [aloe vera care guide](/posts/aloe-vera-care-guide/) has the full light, water, and soil numbers.
 
 ### Are ZZ plants safe for dogs?
 
