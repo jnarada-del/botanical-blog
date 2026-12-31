@@ -96,7 +96,7 @@ Every plant in this table is toxic and is routinely sold to first-time plant own
 | Monstera (*Monstera deliciosa*) | Calcium oxalate | Drooling, vomiting; usually self-limiting | Moderate |
 | Peace lily (*Spathiphyllum*) | Calcium oxalate | Oral burning, drooling, voice change | Moderate — not kidney failure |
 | [Snake plant](/posts/is-snake-plant-toxic-to-cats/) (*Sansevieria trifasciata*) | Saponins | Nausea, vomiting, diarrhea | Moderate |
-| [Aloe vera](/posts/aloe-vera-care-guide/) | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk |
+| [Aloe vera](/posts/is-aloe-vera-toxic-to-cats/) | Anthraquinones | Vomiting, diarrhea, lethargy | Moderate — dehydration risk |
 | Sago palm (*Cycas revoluta*) | Cycasin | Vomiting, black stool, jaundice, seizures | **Emergency** — often fatal |
 | ZZ plant (*Zamioculcas zamiifolia*) | Calcium oxalate | Drooling, pawing at mouth, vomiting, diarrhea | Moderate |
 
