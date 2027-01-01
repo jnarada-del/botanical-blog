@@ -54,7 +54,7 @@ Light figures are targets measured at leaf height at midday; 1 foot-candle (FC) 
 | Haworthia (*Haworthia* spp.) | 1,000‑2,000 | Bone dry, then soak | 30%-50% | Non‑toxic |
 | Holiday cactus (*Schlumbergera bridgesii*) | 300-600 | Top 2 in. dry; 2-3 wk | 40%-50% | Non‑toxic |
 
-Every species in that table appears in the **non-toxic** section of both the ASPCA cat list and the ASPCA dog list; "Non-toxic" in the last column means both. Watermelon peperomia (*Peperomia argyreia*), areca palm (*Dypsis lutescens*), and calathea (*Calathea* spp.) are also on both the cat and dog non-toxic lists and fit the same middle rows of the table; the areca palm wants 400 to 800 FC and fluoride-free water.
+Every species in that table appears in the **non-toxic** section of both the ASPCA cat list and the ASPCA dog list; "Non-toxic" in the last column means both. Watermelon peperomia (*Peperomia argyreia*), areca palm (*Dypsis lutescens*), and calathea (*Calathea* spp.) are also on both the cat and dog non-toxic lists and fit the same middle rows of the table; the areca palm wants 400 to 800 FC and fluoride-free water, and the [calathea care guide](/posts/calathea-care-guide/) gives the calathea's light, humidity and fluoride numbers.
 
 ### The three rows that will kill a plant if you follow the rest
 

@@ -137,7 +137,7 @@ For a household with pets, neither mineral is toxic if a little is eaten with th
 | Shelf, hanging, and small pots | Medium perlite | 20-25% | Weight matters more than durability at this size |
 | Chunky aroid mix | Coarse perlite | 25%, with bark and coir | Same role as in our [chunky aroid soil recipe](/posts/chunky-aroid-soil-mix-guide/) |
 | Succulents and cacti | Pumice or coarse perlite | 40-50% | Either works; pumice anchors a top-heavy rosette |
-| Ferns, calatheas, prayer plants | Medium perlite | 15% | Keep enough moisture-holding material to avoid a bone-dry root ball |
+| Ferns, calatheas, prayer plants | Medium perlite | 15% | Keep enough moisture-holding material to avoid a bone-dry root ball; see the [calathea care guide](/posts/calathea-care-guide/) |
 | Tall floor plants in plastic pots | Pumice | 30% | 10 lb of ballast low in the pot resists tipping |
 | Cuttings and propagation | Perlite plus coir | 50% | Clean, uniform, and easy for new roots to push through |
 | A mix you will not touch for three years | Pumice | 25-30% | Does not crush or migrate; keeps air space open |

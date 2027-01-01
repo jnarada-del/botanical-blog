@@ -128,7 +128,7 @@ Some species are simply mite magnets, and knowing them is useful when you are de
 | *Dracaena*, *Ficus* (including fiddle-leaf fig), schefflera | Large leaves with protected undersides along the midrib | Wipe or wash undersides monthly as routine |
 | Norfolk Island pine | Fine needles hold dry air and hide mites | Tap-test branches gently; damaged needles do not regrow |
 | Hibiscus and croton | High light and water demand, so stress is common | Keep watering steady; stress is what invites the colony |
-| Calathea, maranta, and other thin-leaved tropicals | Thin cuticle that mites pierce easily | Use soap rather than oil at first, and test a leaf |
+| Calathea, maranta, and other thin-leaved tropicals | Thin cuticle that mites pierce easily | Use soap rather than oil at first, and test a leaf | Care numbers are in the [calathea care guide](/posts/calathea-care-guide/) |
 
 Susceptible plants near an infested one should get the same tap test weekly for a month. Mites do not announce themselves, and a colony caught at the stippling stage takes half the effort to clear.
 

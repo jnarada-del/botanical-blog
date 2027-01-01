@@ -69,7 +69,7 @@ Females lay in the top 1 to 2 inches of moist mix, and eggs and young larvae des
 - **Clean the pot rim and saucer.** Algae and old leaf litter are larval food and hold moisture against the soil line.
 - **Open the airflow.** A stuffy corner under a shelf keeps the surface damp for days longer than a spot with moving air.
 
-If a plant cannot tolerate dry surface conditions — ferns, *Calathea*, *Maranta* — keep it on bottom watering and lean on *Bti* and traps rather than forcing a hard dry-down. For plants that arrived in dense, peat-heavy mix, the faster fix is a repot into a bark-based blend; see our [chunky aroid soil recipe](/posts/chunky-aroid-soil-mix-guide/) for a mix that drains in 5 to 9 days.
+If a plant cannot tolerate dry surface conditions — ferns, *Calathea*, *Maranta* — keep it on bottom watering and lean on *Bti* and traps rather than forcing a hard dry-down. Our [calathea care guide](/posts/calathea-care-guide/) covers the watering depth that plant tolerates. For plants that arrived in dense, peat-heavy mix, the faster fix is a repot into a bark-based blend; see our [chunky aroid soil recipe](/posts/chunky-aroid-soil-mix-guide/) for a mix that drains in 5 to 9 days.
 
 ### Step 2: Run Three *Bti* Drenches, 5 to 7 Days Apart
 

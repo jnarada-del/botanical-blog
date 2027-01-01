@@ -130,7 +130,7 @@ The squeeze test is worth doing on your own mix even when you buy it pre-blended
 | Plant or situation | Base to reach for | Why |
 | :--- | :--- | :--- |
 | Aroids: monstera, philodendron, pothos | Buffered coir or bark-forward peat-free blend | Rewets easily; bark and perlite do the drainage work |
-| Ferns, calathea, fittonia | Coir base, kept consistently moist, never soggy | Coir does not go hydrophobic if you slip a day |
+| Ferns, calathea, fittonia | Coir base, kept consistently moist, never soggy | Coir does not go hydrophobic if you slip a day; watering depth is in the [calathea care guide](/posts/calathea-care-guide/) |
 | Snake plant, ZZ, succulents | Either base, at 50%+ mineral | The mineral fraction matters more than the base |
 | Gardenia, citrus, blueberry, azalea | Peat or an ericaceous mix | They want the acidity peat provides |
 | Seedlings and cuttings | Rinsed low-EC coir | Low salt load, easy rewetting, fine particle contact |
