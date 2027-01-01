@@ -66,7 +66,7 @@ Two disagreements worth knowing before you read a competing article:
 
 ## Rewetting Is the Whole Argument
 
-Ask anyone who has killed a plant in a peat mix what went wrong and the answer usually involves a pot that dried out completely and then never absorbed water again. That is not user error; it is the material. Purdue's description is unambiguous: peat "is naturally hydrophobic when dry, which means it repels water," substrates containing peat "must have a wetting agent," and as a high-peat mix dries, it shrinks, pulls away from the container sides, and irrigation "channels down the side of the pot instead of being absorbed."
+Ask anyone who has killed a plant in a peat mix what went wrong and the answer usually involves a pot that dried out completely and then never absorbed water again. That is not user error; it is the material. Purdue's description is unambiguous: peat "is naturally hydrophobic when dry, which means it repels water," substrates containing peat "must have a wetting agent," and as a high-peat mix dries, it shrinks, pulls away from the container sides, and irrigation "channels down the side of the pot instead of being absorbed." Our [hydrophobic soil guide](/posts/hydrophobic-soil-houseplants/) covers how to confirm it with a drop test and how long a soak has to run before the root ball actually takes water.
 
 Coir is the opposite by construction. Premier Tech explains why: coir has no waxy cuticle repelling water the way *Sphagnum* does, so it wets and rewets readily and needs no wetting agent, and long-term crops may not need a maintenance dose of one either. It also does not shrink from the container wall, so there is no gap for water to race down.
 

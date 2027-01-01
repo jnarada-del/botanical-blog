@@ -201,7 +201,7 @@ Watering a fiddle leaf fig is not refilling the whole pot; it is rewetting the l
 
 ### When the soil resists water: the bucket method
 
-Fiddle leaf fig mix that has been allowed to dry hard often shrinks from the pot wall, and water then runs straight down the gap and out the bottom without wetting anything. NYBG calls this hydrophobic soil and gives the fix: water from the bottom by placing the pot in a tub or bucket of tepid water and letting water soak up through the drainage hole. There will be so much air in the soil at first that the pot may float and need to be held down; when the air bubbles stop rising, the soil is saturated, and the pot can be drained and returned. Our pot guide's version is two passes of water, or a 30-minute submersion. Once the mix rehydrates normally, go back to the standard top-watering routine.
+Fiddle leaf fig mix that has been allowed to dry hard often shrinks from the pot wall, and water then runs straight down the gap and out the bottom without wetting anything. NYBG calls this hydrophobic soil and gives the fix: water from the bottom by placing the pot in a tub or bucket of tepid water and letting water soak up through the drainage hole. There will be so much air in the soil at first that the pot may float and need to be held down; when the air bubbles stop rising, the soil is saturated, and the pot can be drained and returned. Our pot guide's version is two passes of water, or a 30-minute submersion. Our [hydrophobic soil guide](/posts/hydrophobic-soil-houseplants/) has the source-by-source soak times and a timed rescue protocol. Once the mix rehydrates normally, go back to the standard top-watering routine.
 
 ### Root rot and the wet-versus-dry signals
 

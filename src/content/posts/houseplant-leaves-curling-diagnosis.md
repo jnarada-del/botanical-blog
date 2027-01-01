@@ -129,7 +129,7 @@ Signs that put this cause at the top of the list:
 
 | What you see | Which cause it fits | Test | Next step |
 | :--- | :--- | :--- | :--- |
-| Curled, wilted leaves; mix dry 2 in. down; pot light | Underwatering | Finger/skewer 2 in. plus lift test | Water thoroughly until it drains; two passes if hydrophobic |
+| Curled, wilted leaves; mix dry 2 in. down; pot light | Underwatering | Finger/skewer 2 in. plus lift test | Water thoroughly until it drains; two passes if hydrophobic (see the [hydrophobic soil guide](/posts/hydrophobic-soil-houseplants/)) |
 | Curled or wilted leaves; mix wet; pot heavy; lower leaves yellow | Overwatering or root rot | Root check: firm and white against brown and soft roots | Stop watering; empty the saucer; follow the [root rot guide](/posts/root-rot-houseplants-diagnosis-treatment/) |
 | Curl began after a repot; plant loose in the pot | Transplant shock or root damage | Tug the stem gently; check root contact with the mix | Hold steady; bright indirect light; no fertilizer for 2 weeks |
 | Curled leaves that improve in the evening and wilt by afternoon | Root-bound or a pot drying out too fast | Time between waterings; roots circling the root ball | Pot up one size |

@@ -62,7 +62,7 @@ The usual advice is to check the top two inches of mix. On most houseplants that
 
 Push a moisture meter or a finger to the bottom inch at the drainage hole, or trust the scale. If you want the logic of that wet-dry cycle explained properly, the [yellow-leaf diagnostic](/posts/houseplant-leaves-turning-yellow-diagnosis/) walks through the same pot-weight test as a single-point check; this article uses the same measurement to build a schedule.
 
-> **Editorial Tip:** If the mix has gone hydrophobic — water runs straight down the sides and out the hole without wetting anything — a slow top watering will not fix it. Set the pot in a basin of water to two-thirds its height for 30 minutes, then let it drain fully. That is the one time you add water without waiting for the scale, because the pot never actually absorbed the last watering.
+> **Editorial Tip:** If the mix has gone hydrophobic — water runs straight down the sides and out the hole without wetting anything — a slow top watering will not fix it. Set the pot in a basin of water to two-thirds its height for 30 minutes, then let it drain fully. That is the one time you add water without waiting for the scale, because the pot never actually absorbed the last watering. The [hydrophobic soil guide](/posts/hydrophobic-soil-houseplants/) has the drop test and says when to repot instead.
 
 ## Why "Once a Month" Is Right in December and Wrong in June
 
