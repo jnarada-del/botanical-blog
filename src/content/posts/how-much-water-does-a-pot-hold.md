@@ -162,7 +162,7 @@ Three rules keep the margin from turning into a flood:
 - **Two passes for a bone-dry pot.** When peat has dried hard it repels water and channels it down the sides (Clemson; WSU). Water once, wait 30 minutes, and water again — or submerge the root ball in a bucket for about 30 minutes (Iowa State; WSU says wait until air bubbles stop rising), then let it drain.
 - **Flush on a schedule.** WSU's handbook recommends flushing plants every four to six months with water equal to twice the pot's volume — a 6-inch pot at 10 cups needs about 20 cups (4.7 L) to leach. Flush before you fertilize, not after.
 
-Bottom watering is a fair alternative, and it keeps the foliage dry and the surface less hospitable to fungus gnats. Its drawback is salt: WSU and About the Garden both note that bottom watering can leave a white salt crust on the surface, so a top-water flush every month or two is worth keeping in the routine.
+Bottom watering is a fair alternative, and it keeps the foliage dry and the surface less hospitable to fungus gnats — our [how long to bottom water guide](/posts/how-long-to-bottom-water-houseplants/) has the timing by pot size and the surface test. Its drawback is salt: WSU and About the Garden both note that bottom watering can leave a white salt crust on the surface, so a top-water flush every month or two is worth keeping in the routine.
 
 ## December Check: Same Pot, Slower Clock
 

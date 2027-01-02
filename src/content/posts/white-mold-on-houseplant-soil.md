@@ -104,7 +104,7 @@ Work down this list until the surface passes the 48-hour test. Each step is meas
 
 ### Bottom watering: a tool, not a cure
 
-Bottom watering — setting the pot in a few inches of water and letting the mix wick it up — keeps the surface dry by design, and extension offices recommend it for exactly that reason, including as a defense against the [fungus gnats](/posts/fungus-gnats-houseplants-eradication-protocol/) that follow wet organic media. Two caveats keep it honest. First, wicking is slow and uneven in a dense mix, so the top may stay dry while the bottom sits saturated for a week. Second, it does nothing about a colony that is already feeding on the bark in the mix. Use it on repeat offenders, and keep checking 2 in. down.
+Bottom watering — setting the pot in a few inches of water and letting the mix wick it up — keeps the surface dry by design, and extension offices recommend it for exactly that reason, including as a defense against the [fungus gnats](/posts/fungus-gnats-houseplants-eradication-protocol/) that follow wet organic media. Two caveats keep it honest. First, wicking is slow and uneven in a dense mix, so the top may stay dry while the bottom sits saturated for a week. Second, it does nothing about a colony that is already feeding on the bark in the mix. Use it on repeat offenders, and keep checking 2 in. down — our [bottom watering guide](/posts/how-long-to-bottom-water-houseplants/) covers how long the soak should run and the salt flush that goes with it.
 
 ## When to Repot Instead
 

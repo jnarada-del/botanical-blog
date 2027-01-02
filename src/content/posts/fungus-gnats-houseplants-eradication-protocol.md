@@ -64,7 +64,7 @@ The sequence matters more than any single product: surface dryness removes the e
 
 Females lay in the top 1 to 2 inches of moist mix, and eggs and young larvae desiccate quickly when that layer dries. Check with a finger or a wooden skewer: if it comes out clean and the surface crumbles, you are at target. The dry layer should never extend into the root ball — the goal is a dry crust over a still-moist pot, not a stressed plant.
 
-- **Bottom-water** for the length of the treatment. Set the pot in 1 to 2 inches of water for 20 to 30 minutes, then discard the runoff. Roots drink, the surface stays dry, and the top inch does not re-wet.
+- **Bottom-water** for the length of the treatment. Set the pot in 1 to 2 inches of water for 20 to 30 minutes, then discard the runoff. Roots drink, the surface stays dry, and the top inch does not re-wet. Our [bottom watering guide](/posts/how-long-to-bottom-water-houseplants/) explains how basin depth changes uptake.
 - **Top-dress** with 1/2 to 1 inch of coarse sand, grit, or fine gravel. This layer dries within hours and makes the surface unattractive to egg-laying females.
 - **Clean the pot rim and saucer.** Algae and old leaf litter are larval food and hold moisture against the soil line.
 - **Open the airflow.** A stuffy corner under a shelf keeps the surface damp for days longer than a spot with moving air.
